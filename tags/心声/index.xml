@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>心声 on 美阅</title>
+    <link>https://moonue.com/tags/%E5%BF%83%E5%A3%B0/</link>
+    <description>Recent content in 心声 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 17 Dec 2022 23:56:13 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/%E5%BF%83%E5%A3%B0/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>欢迎来到美阅</title>
+      <link>https://moonue.com/posts/welcome-to-meiyue-blog/</link>
+      <pubDate>Sat, 17 Dec 2022 23:56:13 +0800</pubDate>
+      <guid>https://moonue.com/posts/welcome-to-meiyue-blog/</guid>
+      <description>&lt;p&gt;当你看到这篇文章的时候，很高兴的告诉你，美阅已经基本更新完了大家常用的软件，在这些时间里，真的很感谢默默付出的人，是他们把优秀的软件，带给千家万户，数以万计的电脑运行他们。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>IDM6.42.22 on 美阅</title>
+    <link>https://moonue.com/tags/idm6.42.22/</link>
+    <description>Recent content in IDM6.42.22 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 05 Oct 2024 07:30:03 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/idm6.42.22/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>IDM6.42.22 Internet Download Manager开心版</title>
+      <link>https://moonue.com/posts/idm-6-42-download-manager/</link>
+      <pubDate>Sat, 05 Oct 2024 07:30:03 +0800</pubDate>
+      <guid>https://moonue.com/posts/idm-6-42-download-manager/</guid>
+      <description>&lt;p&gt;关于 IDM 相信大家都不陌生，它的全称是 Internet Download Manager（简称 IDM），向来被誉为是最强的下载神器。最近我给大家推荐了ndm，但是再用的过程中，发现还是有问题，主要是我需要下载网站http网址文件的时候，下载不了，不知道是不是哪里设置错误，所以只能暂时搁置，重新使用idm下载。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

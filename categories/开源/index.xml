@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>开源 on 美阅</title>
+    <link>https://moonue.com/categories/%E5%BC%80%E6%BA%90/</link>
+    <description>Recent content in 开源 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Fri, 21 Mar 2025 07:21:20 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/categories/%E5%BC%80%E6%BA%90/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>馆藏免费图书大更新z-lib</title>
+      <link>https://moonue.com/posts/z-library-unlimited-books-download/</link>
+      <pubDate>Fri, 21 Mar 2025 07:21:20 +0800</pubDate>
+      <guid>https://moonue.com/posts/z-library-unlimited-books-download/</guid>
+      <description>&lt;p&gt;关于免费下载书籍的地方越来越少，主要还是看得少，但是不得不说比起很多网上找的资源，依然没有书籍获取的质量高，一段时间获取的这个z-lib下载的地址都被封了，导致用不了。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>音源大更新，落雪音乐下载</title>
+      <link>https://moonue.com/posts/lx-music-sources-update-download/</link>
+      <pubDate>Fri, 27 Dec 2024 07:38:51 +0800</pubDate>
+      <guid>https://moonue.com/posts/lx-music-sources-update-download/</guid>
+      <description>&lt;p&gt;最近没有更新美阅的文章了，时间感觉不知不觉就过了一个月了，当然今天给大家分享几个不错的落雪音源，朴素的分享，从上次一次分享几十个音乐的软件，发现真正我们用的其实就那么几个，最好用的还是落雪音乐，从软件下载的角度，落雪音源目前是最好的第三方音乐软件最好的补充版本。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Omnivore 的关闭，Wallabag 的完美替代</title>
+      <link>https://moonue.com/posts/omnivore-alternative-wallabag/</link>
+      <pubDate>Wed, 27 Nov 2024 07:25:22 +0800</pubDate>
+      <guid>https://moonue.com/posts/omnivore-alternative-wallabag/</guid>
+      <description>&lt;p&gt;不得不说最近免费软件 Omnivore 是最让人唏嘘的一件事，这是一款稍后阅读软件，当时红极一时，我也是去尝试使用了一下，软件体验非常不错，但是刚用习惯，就被打脸了，作者火速关闭了服务，这款软件是非常的方便，而且还有多个客户端可以使用。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>免费开源的Umi-OCR 文字识别工具</title>
+      <link>https://moonue.com/posts/umi-ocr-open-source-text-recognition/</link>
+      <pubDate>Wed, 29 Mar 2023 07:47:08 +0800</pubDate>
+      <guid>https://moonue.com/posts/umi-ocr-open-source-text-recognition/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;免费，开源，可批量的离线OCR软件&lt;/strong&gt;平时文字识别，比较麻烦，只能借助微信，或者QQ。但是使用Umi-OCR的话，就很方便了。不需要去登陆微信，就可以去文字识别，非常的方便。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>推荐一款免费开源的六零导航页</title>
+      <link>https://moonue.com/posts/open-source-browser-start-pages/</link>
+      <pubDate>Sat, 11 Mar 2023 07:09:22 +0800</pubDate>
+      <guid>https://moonue.com/posts/open-source-browser-start-pages/</guid>
+      <description>&lt;p&gt;在众多的导航页中，我特别推荐这款六零导航页，美观大方的界面，看着就特别的喜欢，而且作者已经把这套软件进行了开源。大家可以免费使用，喜欢动手的小伙伴，可以去尝试使用，后台采用 PHP+MySql ，稍微懂点代码的，应该就知道这个导航使用起来会很方便。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

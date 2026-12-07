@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>V2Ray on 美阅</title>
+    <link>https://moonue.com/tags/v2ray/</link>
+    <description>Recent content in V2Ray on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 05 Mar 2023 07:46:19 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/v2ray/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>美国小火箭账号免费分享-ios美区Shadowrocket账号共享</title>
+      <link>https://moonue.com/posts/shadowrocket-ios-account-tips/</link>
+      <pubDate>Sun, 05 Mar 2023 07:46:19 +0800</pubDate>
+      <guid>https://moonue.com/posts/shadowrocket-ios-account-tips/</guid>
+      <description>&lt;h2 id=&#34;概述&#34;&gt;概述&lt;/h2&gt;
+&lt;p&gt;• 1、Shadowrocket俗称“ 小火箭 ” ，用于iOS苹果端使用代理（外网加速）的主流APP
+• 2、Shadowrocket 无法在境内App Store搜索下载，必须境外ID并且购买此APP
+• 3、本站提供的ID已经购买过Shadowrocket ，请详细阅读以下内容遵守使用规则&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>V2Ray客户端下载</title>
+      <link>https://moonue.com/posts/v2ray-multi-platform-clients/</link>
+      <pubDate>Mon, 14 Nov 2022 22:50:53 +0800</pubDate>
+      <guid>https://moonue.com/posts/v2ray-multi-platform-clients/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;V2Ray&lt;/strong&gt;是近几年兴起的科学上网技术，采用新的协议，因功能强大、能有效抵抗墙的干扰而广受好评。&lt;strong&gt;V2Ray官网&lt;/strong&gt;是 &lt;a href=&#34;https://v2ray.com/&#34;&gt;https://v2ray.com&lt;/a&gt;，目前已被墙无法直接打开。&lt;/p&gt;
+&lt;p&gt;本站提供&lt;strong&gt;V2Ray最新版&lt;/strong&gt;Windows(PC/电脑)客户端、Android(安卓)客户端、Mac(苹果电脑)客户端和iOS(iphone/ipad)客户端的供网友下载。与&lt;strong&gt;Shadowsocks&lt;/strong&gt;（SS、酸酸）和&lt;strong&gt;ShadowsocksR&lt;/strong&gt;（SSR、酸酸乳）不同，V2Ray官方未提供各平台的GUI客户端（实际上V2Ray不区分客户端和服务端）。许多第三方开发人员基于V2Ray核心开发了适用于各平台的GUI客户端，因此每个平台均有多个选择。更新时间： 2022-09-11&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

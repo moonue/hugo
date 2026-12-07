@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Jellyfin on 美阅</title>
+    <link>https://moonue.com/categories/jellyfin/</link>
+    <description>Recent content in Jellyfin on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 22 Aug 2023 08:01:16 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/categories/jellyfin/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Jellyfin Android客户端下载</title>
+      <link>https://moonue.com/posts/jellyfin-android-client-download/</link>
+      <pubDate>Tue, 22 Aug 2023 08:01:16 +0800</pubDate>
+      <guid>https://moonue.com/posts/jellyfin-android-client-download/</guid>
+      <description>&lt;p&gt;&lt;img alt=&#34;Jellyfin&#34; loading=&#34;lazy&#34; src=&#34;https://p.tenmeng.com/i/2025/04/03/67edc69cbfc8b.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;Jellyfin 是志愿者构建的媒体解决方案，可让您掌控您的媒体。从您自己的服务器流式传输到任何设备，不附加任何条件。您的媒体、您的服务器、您的方式。&lt;/p&gt;
+&lt;p&gt;Android地址：https://aijige.com:5210/s/M2McGJwbLkX5edf&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

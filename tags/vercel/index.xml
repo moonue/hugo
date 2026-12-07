@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Vercel on 美阅</title>
+    <link>https://moonue.com/tags/vercel/</link>
+    <description>Recent content in Vercel on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 13 Apr 2023 07:32:20 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/vercel/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hexo博客部署到Vercel</title>
+      <link>https://moonue.com/posts/hexo-deploy-to-vercel/</link>
+      <pubDate>Thu, 13 Apr 2023 07:32:20 +0800</pubDate>
+      <guid>https://moonue.com/posts/hexo-deploy-to-vercel/</guid>
+      <description>&lt;p&gt;Vercel简介：&lt;a href=&#34;https://vercel.com/dashboard&#34;&gt;vercel&lt;/a&gt;是一个代码托管平台，它能够托管你的静态html界面，甚至能够托管你的node.js与Python服务端脚本，是&lt;strong&gt;不想买服务器的懒人的福音&lt;/strong&gt;！本来我也是在阿里云服务器上部署的宝塔，但是最后经过考量，还是部署在Vercel上面，经过昨天的测试，Vercel是真的香，关键是速度还很快。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;Vercel_2023-04-13_06-35-44&#34; loading=&#34;lazy&#34; src=&#34;https://tt.tenmeng.com/moon/2023/03/Vercel_2023-04-13_06-35-44.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;本篇教程是我本来已经部署好本地的hexo，而且已经可以生成静态网页，只是从原来上传到服务器的方式，更换到Vercel平台，其中涉及到本地上传到 Github。 然后登陆Vercel，导入项目。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

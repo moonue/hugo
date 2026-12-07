@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Docker on 美阅</title>
+    <link>https://moonue.com/categories/docker/</link>
+    <description>Recent content in Docker on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Fri, 23 Dec 2022 18:05:05 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/categories/docker/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>群晖 Docker 安装 Alist</title>
+      <link>https://moonue.com/posts/synology-docker-alist-installation/</link>
+      <pubDate>Fri, 23 Dec 2022 18:05:05 +0800</pubDate>
+      <guid>https://moonue.com/posts/synology-docker-alist-installation/</guid>
+      <description>&lt;p&gt;Alist 是我一次在看到 UP 主推荐的时候认识的，当时版本还比较早，安装到我的服务器的时候，用着也并没有惊艳到我，当我的群晖搭建好的时候，就想着多装一点 docker ，这时候看到我的 Docker 就运行了几个项目，又想着再次搭建 Alist，其实在使用的过程中，发现 Alist 并不适合群晖，如果用 VPS 搭建效果会更好，但是如果你没有 VPS ，那还是用群晖搭建，毕竟可以锻炼自己的动手能力。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>X-ui 可视化面板安装和使用教程</title>
+      <link>https://moonue.com/posts/x-ui-panel-install-and-usage/</link>
+      <pubDate>Thu, 22 Dec 2022 22:23:35 +0800</pubDate>
+      <guid>https://moonue.com/posts/x-ui-panel-install-and-usage/</guid>
+      <description>&lt;p&gt;在上外网的时候，总会有人问，如何上外网，其实差的就是梯子，梯子自建或者购买别人的机场，一听说自建，就担心自己的技术不行，其实，现在已经有很多大神，分享了他们的搭建脚本。基本上都可以一键搭建了，非常的简单，搭建完，只需要使用可视化面板，即可完成简单的设置，软件后端，就可以在服务器上面跑起来了。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>一键搭建 Telegram 的 MTProto 代理</title>
+      <link>https://moonue.com/posts/telegram-mtproto-proxy-setup/</link>
+      <pubDate>Thu, 22 Dec 2022 21:27:30 +0800</pubDate>
+      <guid>https://moonue.com/posts/telegram-mtproto-proxy-setup/</guid>
+      <description>&lt;h3 id=&#34;mtproto协议介绍&#34;&gt;MTProto协议介绍&lt;/h3&gt;
+&lt;p&gt;MTProto协议是 Telegram 为了对抗网络封锁开发的专用代理（MTProxy）协议，目前全平台的 TG 客户端中都支持MTProto协议和MTProxy代理。有了MTProxy代理，即使没有VPN或者其他代理的情况下，也能顺畅访问TG。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>全球最大的书库软件 ZLibary-Android下载</title>
+      <link>https://moonue.com/posts/z-library-official-android-app/</link>
+      <pubDate>Tue, 13 Dec 2022 09:19:53 +0800</pubDate>
+      <guid>https://moonue.com/posts/z-library-official-android-app/</guid>
+      <description>&lt;h3 id=&#34;简介&#34;&gt;简介&lt;/h3&gt;
+&lt;p&gt;号称全球最大的数字图书馆的 ZLibary，相信大家早已不陌生，只可惜因为版权原因，域名总是没过多久就失效，无法直接访问，通过朋友分享的 app ，终于可以使用了，搜索和下载也非常好用，唯一不足的是 app 需要翻墙，不然会连接不上，不过，有希望总是好的，希望这次别再失效了！！&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>群晖 nas 搭建个人图书馆一(calibre-web 环境搭建)</title>
+      <link>https://moonue.com/posts/synology-nas-calibre-web-setup/</link>
+      <pubDate>Mon, 28 Nov 2022 23:52:09 +0800</pubDate>
+      <guid>https://moonue.com/posts/synology-nas-calibre-web-setup/</guid>
+      <description>&lt;h2 id=&#34;功能简介&#34;&gt;功能简介&lt;/h2&gt;
+&lt;p&gt;平时喜欢搜集网络上的精品电子书，那么管理成为了一个问题，放在硬盘的一堆电子书文件，想看也不知道看哪本，正好安装了黑群晖，了解到 Cal­i­bre web 这样的一个开源项目，于是就完成了这样的项目搭建。功能包括：&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>腾讯云服务器上安装 docker 和 Docker compose</title>
+      <link>https://moonue.com/posts/synology-docker-and-compose-guide/</link>
+      <pubDate>Fri, 30 Sep 2022 07:52:05 +0800</pubDate>
+      <guid>https://moonue.com/posts/synology-docker-and-compose-guide/</guid>
+      <description>&lt;h1 id=&#34;先决条件&#34;&gt;先决条件&lt;/h1&gt;
+&lt;p&gt;要成功安装 Docker Desktop，您必须：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;满足&lt;a href=&#34;https://docs.docker.com/desktop/install/linux-install/#system-requirements&#34;&gt;系统要求&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;拥有 Ubuntu Jammy Jellyfish 22.04 (LTS) 或 Ubuntu Impish Indri 21.10 的 64 位版本。&lt;code&gt;x86_64&lt;/code&gt;（或&lt;code&gt;amd64&lt;/code&gt;）架构支持 Docker Desktop 。&lt;/li&gt;
+&lt;li&gt;卸载 Docker Desktop for Linux 的技术预览版或 beta 版。运行：&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;sudo apt remove docker-desktop&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

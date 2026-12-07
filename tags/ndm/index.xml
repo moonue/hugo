@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>NDM on 美阅</title>
+    <link>https://moonue.com/tags/ndm/</link>
+    <description>Recent content in NDM on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Fri, 27 Sep 2024 07:38:04 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/ndm/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>免费神器NDM！支持多协议下载，IDM最佳的替代神器</title>
+      <link>https://moonue.com/posts/neat-download-manager-multi-protocol/</link>
+      <pubDate>Fri, 27 Sep 2024 07:38:04 +0800</pubDate>
+      <guid>https://moonue.com/posts/neat-download-manager-multi-protocol/</guid>
+      <description>&lt;p&gt;缘起最近下载文件，老是会跳出弹窗，原来是Internet Download Manager识别了软件是破解版本。一下载就会弹出提示框，软件下载链接错误，然后就是提示需要升级之类的。这款软件用了两三年了，真的用的很好，但是一直用的也没有问题，时过境迁，但又无能为力，毕竟软件是需要付费的。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

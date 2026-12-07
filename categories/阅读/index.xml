@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>阅读 on 美阅</title>
+    <link>https://moonue.com/categories/%E9%98%85%E8%AF%BB/</link>
+    <description>Recent content in 阅读 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 21 Oct 2024 22:06:43 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/categories/%E9%98%85%E8%AF%BB/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>极致的阅读体验，让读书是一种享受</title>
+      <link>https://moonue.com/posts/legado-book-sources-and-settings/</link>
+      <pubDate>Mon, 21 Oct 2024 22:06:43 +0800</pubDate>
+      <guid>https://moonue.com/posts/legado-book-sources-and-settings/</guid>
+      <description>&lt;p&gt;在上次和大家分享读书软件，看到很多用户留言，希望方便在线看书，当然这个也是用户痛点，有人希望在不同平台读书，加上现在多个设备，在线看书也很方便。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>我的新的纯净阅读软件-legado阅读</title>
+      <link>https://moonue.com/posts/legado-open-source-novel-reader/</link>
+      <pubDate>Wed, 09 Oct 2024 07:32:14 +0800</pubDate>
+      <guid>https://moonue.com/posts/legado-open-source-novel-reader/</guid>
+      <description>&lt;p&gt;上次和大家分享了一款阅读软件，但是还是有那么一些不方便的地方，例如没有找到软件能够设置在进入阅读器的地方，能够自动进入上次阅读的书籍，继续上次的阅读，例如更换阅读的字体，以及能够方便更换阅读时的背景，等等问题。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

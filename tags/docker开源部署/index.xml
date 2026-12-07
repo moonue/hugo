@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Docker开源部署 on 美阅</title>
+    <link>https://moonue.com/tags/docker%E5%BC%80%E6%BA%90%E9%83%A8%E7%BD%B2/</link>
+    <description>Recent content in Docker开源部署 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Fri, 30 Sep 2022 07:52:05 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/docker%E5%BC%80%E6%BA%90%E9%83%A8%E7%BD%B2/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>腾讯云服务器上安装 docker 和 Docker compose</title>
+      <link>https://moonue.com/posts/synology-docker-and-compose-guide/</link>
+      <pubDate>Fri, 30 Sep 2022 07:52:05 +0800</pubDate>
+      <guid>https://moonue.com/posts/synology-docker-and-compose-guide/</guid>
+      <description>&lt;h1 id=&#34;先决条件&#34;&gt;先决条件&lt;/h1&gt;
+&lt;p&gt;要成功安装 Docker Desktop，您必须：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;满足&lt;a href=&#34;https://docs.docker.com/desktop/install/linux-install/#system-requirements&#34;&gt;系统要求&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;拥有 Ubuntu Jammy Jellyfish 22.04 (LTS) 或 Ubuntu Impish Indri 21.10 的 64 位版本。&lt;code&gt;x86_64&lt;/code&gt;（或&lt;code&gt;amd64&lt;/code&gt;）架构支持 Docker Desktop 。&lt;/li&gt;
+&lt;li&gt;卸载 Docker Desktop for Linux 的技术预览版或 beta 版。运行：&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;sudo apt remove docker-desktop&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>KOReader on 美阅</title>
+    <link>https://moonue.com/tags/koreader/</link>
+    <description>Recent content in KOReader on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 05 Sep 2024 07:31:16 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/koreader/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>免费开源的手机看书软件KOReader</title>
+      <link>https://moonue.com/posts/koreader-e-ink-reader-guide/</link>
+      <pubDate>Thu, 05 Sep 2024 07:31:16 +0800</pubDate>
+      <guid>https://moonue.com/posts/koreader-e-ink-reader-guide/</guid>
+      <description>&lt;p&gt;说起看书软件，我也是体验了七八款，从最开始的Kindle，到现在推荐的软件，一直希望找一个合适的手机软件看书，奈何kindle软件要联网下载，并不是很方便，而且需要发送到指定邮箱。文件格式限制还不少。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

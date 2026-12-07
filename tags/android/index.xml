@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Android on 美阅</title>
+    <link>https://moonue.com/tags/android/</link>
+    <description>Recent content in Android on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 01 Apr 2024 06:55:02 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/android/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Android apk 软件下载汇总</title>
+      <link>https://moonue.com/posts/android-apk-apps-collection/</link>
+      <pubDate>Mon, 01 Apr 2024 06:55:02 +0800</pubDate>
+      <guid>https://moonue.com/posts/android-apk-apps-collection/</guid>
+      <description>&lt;h3 id=&#34;前言&#34;&gt;前言&lt;/h3&gt;
+&lt;p&gt;在上传WINDOWS 软件之后，已经开始计划安卓软件的备份，当然我这些都是自己安装的，其中我们终于有所突破，使用 Nextcloud，部署到群晖中使用，apk软件终于实现不会下载就成为zip格式的软件而烦恼。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

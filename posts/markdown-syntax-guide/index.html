@@ -1,0 +1,451 @@
+<!doctype html><html lang=zh dir=auto data-theme=auto><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name=robots content="index, follow"><title>談談 Markdown 編輯器 | 美阅</title><meta name=keywords content="Markdown"><meta name=description content="多年前，我曾寫過一個 Markdown 編輯器，不過是一時心血來潮，沒有認真打理，亦未作宣傳，不覺間竟成了我 GitHub 上星數最多的一個項目。而我認真寫作的一個 Python Markdown Parser 還未過千星，人心之難測幾何哉。  寫 Markdown Editor 不過是因為好玩，過後自己並不曾使用，便至於荒疏了，因為「自己使用是一個很重要的原則」。 選擇 Markdown 便是選擇自由，選擇不受制於編輯器的自由，因為任何一個文本輸入框都可以成為你的 Markdown 編輯器。 正如 Markdown 的作者 John Gruber 所言： A Markdown-formatted document should be publishable as-is, as plain text, without looking like it’s been marked up with tags or formatting instructions&mldr; To this end, Markdown’s syntax is comprised entirely of punctuation characters, which punctuation characters have been carefully chosen so as to look like what they mean. E.g., asterisks around a word actually look like emphasis. Markdown lists look like, well, lists. 雖然 Markdown 整體的語法設計並不完美，但並不妨礙它成為當今最流行的文本標記語言。誠如 John Gruber 所說，Markdown 的標記符號確實是精心挑選的（carefully chosen）的，符號本身的表意簡潔明瞭，而需要學習的語法量較少，最是適合文字工作者。 譬如當我們看到**這種強調**的文法時，我們一眼便知道它表示強調，而不必看到渲染後的結果，這也正是 Markdown 的設計初衷。如果你必定要使用一個 Markdown 編輯器才能使用 Markdown 寫作的話，「你可能在用假的 Markdown」。 自然，我並不是排斥 Markdown 編輯器。即使達到了手中無劍心中有劍的境界，亦不妨手持利刃，只是其究竟是否利刃？ 最下者，實時預覽之 Markdown 編輯器。何也？實時預覽一是無用，二是擾人思緒。 編輯器之實時預覽多半與最終呈現效果並不一致，最終的展現效果當是由最終頁的樣式決定的，而這個樣式通常並非實時預覽時的樣式。既是如此，又何必實時預覽。Markdown 是所想即所得，假使預覽，亦只是檢查一下是否有些許不當的標記文法。 更要緊者便是擾人思緒。寫作之時，當專注於內容，而非樣式。不像一般的所見即所得編輯器，Markdown 的實時預覽多半是與寫作輸入框分開的。實時預覽，屏幕便不得不實時刷新，勾引作者去看渲染後的結果，於寫作無益，打擾作者思緒罷了。 次下者，花姿招展文法高亮之 Markdown 編輯器也。這不過是代碼編輯器的通病，用顏色來提示代碼文法固然不錯，但用於 Markdown 則失之偏頗了。顏色是用來提醒代碼文法的，Markdown 卻是寫作之用，這番提醒於寫作無益，亦只是打擾作者思緒罷了。便是有文法高亮，亦當節制，不過灰度上的變化便可。 我個人覺得 GitHub Issues 的輸入框便是很不錯的 Markdown 編輯器。事實上任何一個大小適合的  都是個合格的 Markdown 編輯器，如果再加上一個最終預覽功能的話，便是錦上添花了。GitHub Issues 的輸入框正如此，其預覽功能所顯示的樣式亦是文字最終的呈現效果，最是完美的編輯器。 這樣想來，我之所作編輯器倒不算很壞的編輯器，文法高亮之顏色相當節制，有預覽功能而無實時預覽之擾人。是否應該撿起這最多星之項目呢？可是我已成為了 <textarea> 愛好者，於此種編輯器並無憐惜之情。 最後一點建言。排版，應當是寫作完成之後才需要做的事。寫作需要無拘無束，心無旁騖。便如圖片、鏈接等，可於寫作完成之後再標注，圖片不妨在其處放一個標記符號，鏈接不妨先放在文本框里，不急於與文字對應上。待到文字有成，需要預覽之時，再拾遺補缺。</p>"><meta name=author content="Me"><link rel=canonical href=https://moonue.com/posts/markdown-syntax-guide/><link crossorigin=anonymous href=/assets/css/stylesheet.bd7dc122235f1869c40d09a31ffd40045c95ab2f2b74e6b04023caf684bffa18.css integrity="sha256-vX3BIiNfGGnEDQmjH/1ABFyVqy8rdOawQCPK9oS/+hg=" rel="preload stylesheet" as=style><link rel=icon href=https://moonue.com/favicon.ico><link rel=icon type=image/png sizes=16x16 href=https://moonue.com/favicon-16x16.png><link rel=icon type=image/png sizes=32x32 href=https://moonue.com/favicon-32x32.png><link rel=apple-touch-icon href=https://moonue.com/apple-touch-icon.png><link rel=mask-icon href=https://moonue.com/safari-pinned-tab.svg><meta name=theme-color content="#2e2e33"><meta name=msapplication-TileColor content="#2e2e33"><link rel=alternate hreflang=zh href=https://moonue.com/posts/markdown-syntax-guide/><noscript><style>#theme-toggle,.top-link{display:none}</style><style>@media(prefers-color-scheme:dark){:root{--theme:rgb(29, 30, 32);--entry:rgb(46, 46, 51);--primary:rgb(218, 218, 219);--secondary:rgb(155, 156, 157);--tertiary:rgb(65, 66, 68);--content:rgb(196, 196, 197);--code-block-bg:rgb(46, 46, 51);--code-bg:rgb(55, 56, 62);--border:rgb(51, 51, 51);color-scheme:dark}.list{background:var(--theme)}.toc{background:var(--entry)}}</style></noscript><script>localStorage.getItem("pref-theme")==="dark"?document.querySelector("html").dataset.theme="dark":localStorage.getItem("pref-theme")==="light"?document.querySelector("html").dataset.theme="light":window.matchMedia("(prefers-color-scheme: dark)").matches?document.querySelector("html").dataset.theme="dark":document.querySelector("html").dataset.theme="light"</script><script>(function(){const t=localStorage.getItem("pref-theme"),n=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,e=t?t:n?"dark":"light";document.documentElement.setAttribute("data-theme",e),document.documentElement.dataset.theme=e,e==="dark"?document.documentElement.classList.add("dark"):document.documentElement.classList.remove("dark")})()</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0303698314048951" crossorigin=anonymous></script><meta property="og:url" content="https://moonue.com/posts/markdown-syntax-guide/"><meta property="og:site_name" content="美阅"><meta property="og:title" content="談談 Markdown 編輯器"><meta property="og:description" content="多年前，我曾寫過一個 Markdown 編輯器，不過是一時心血來潮，沒有認真打理，亦未作宣傳，不覺間竟成了我 GitHub 上星數最多的一個項目。而我認真寫作的一個 Python Markdown Parser 還未過千星，人心之難測幾何哉。 寫 Markdown Editor 不過是因為好玩，過後自己並不曾使用，便至於荒疏了，因為「自己使用是一個很重要的原則」。 選擇 Markdown 便是選擇自由，選擇不受制於編輯器的自由，因為任何一個文本輸入框都可以成為你的 Markdown 編輯器。 正如 Markdown 的作者 John Gruber 所言： A Markdown-formatted document should be publishable as-is, as plain text, without looking like it’s been marked up with tags or formatting instructions… To this end, Markdown’s syntax is comprised entirely of punctuation characters, which punctuation characters have been carefully chosen so as to look like what they mean. E.g., asterisks around a word actually look like emphasis. Markdown lists look like, well, lists. 雖然 Markdown 整體的語法設計並不完美，但並不妨礙它成為當今最流行的文本標記語言。誠如 John Gruber 所說，Markdown 的標記符號確實是精心挑選的（carefully chosen）的，符號本身的表意簡潔明瞭，而需要學習的語法量較少，最是適合文字工作者。 譬如當我們看到**這種強調**的文法時，我們一眼便知道它表示強調，而不必看到渲染後的結果，這也正是 Markdown 的設計初衷。如果你必定要使用一個 Markdown 編輯器才能使用 Markdown 寫作的話，「你可能在用假的 Markdown」。 自然，我並不是排斥 Markdown 編輯器。即使達到了手中無劍心中有劍的境界，亦不妨手持利刃，只是其究竟是否利刃？ 最下者，實時預覽之 Markdown 編輯器。何也？實時預覽一是無用，二是擾人思緒。 編輯器之實時預覽多半與最終呈現效果並不一致，最終的展現效果當是由最終頁的樣式決定的，而這個樣式通常並非實時預覽時的樣式。既是如此，又何必實時預覽。Markdown 是所想即所得，假使預覽，亦只是檢查一下是否有些許不當的標記文法。 更要緊者便是擾人思緒。寫作之時，當專注於內容，而非樣式。不像一般的所見即所得編輯器，Markdown 的實時預覽多半是與寫作輸入框分開的。實時預覽，屏幕便不得不實時刷新，勾引作者去看渲染後的結果，於寫作無益，打擾作者思緒罷了。 次下者，花姿招展文法高亮之 Markdown 編輯器也。這不過是代碼編輯器的通病，用顏色來提示代碼文法固然不錯，但用於 Markdown 則失之偏頗了。顏色是用來提醒代碼文法的，Markdown 卻是寫作之用，這番提醒於寫作無益，亦只是打擾作者思緒罷了。便是有文法高亮，亦當節制，不過灰度上的變化便可。 我個人覺得 GitHub Issues 的輸入框便是很不錯的 Markdown 編輯器。事實上任何一個大小適合的 都是個合格的 Markdown 編輯器，如果再加上一個最終預覽功能的話，便是錦上添花了。GitHub Issues 的輸入框正如此，其預覽功能所顯示的樣式亦是文字最終的呈現效果，最是完美的編輯器。 這樣想來，我之所作編輯器倒不算很壞的編輯器，文法高亮之顏色相當節制，有預覽功能而無實時預覽之擾人。是否應該撿起這最多星之項目呢？可是我已成為了 <textarea> 愛好者，於此種編輯器並無憐惜之情。 最後一點建言。排版，應當是寫作完成之後才需要做的事。寫作需要無拘無束，心無旁騖。便如圖片、鏈接等，可於寫作完成之後再標注，圖片不妨在其處放一個標記符號，鏈接不妨先放在文本框里，不急於與文字對應上。待到文字有成，需要預覽之時，再拾遺補缺。"><meta property="og:locale" content="zh_CN"><meta property="og:type" content="article"><meta property="article:section" content="posts"><meta property="article:published_time" content="2018-05-13T14:02:12+08:00"><meta property="article:modified_time" content="2018-05-13T14:02:12+08:00"><meta property="article:tag" content="Markdown"><meta property="og:image" content="https://moonue.com/opengraph.webp"><meta name=twitter:card content="summary_large_image"><meta name=twitter:image content="https://moonue.com/opengraph.webp"><meta name=twitter:title content="談談 Markdown 編輯器"><meta name=twitter:description content="多年前，我曾寫過一個 Markdown 編輯器，不過是一時心血來潮，沒有認真打理，亦未作宣傳，不覺間竟成了我 GitHub 上星數最多的一個項目。而我認真寫作的一個 Python Markdown Parser 還未過千星，人心之難測幾何哉。 寫 Markdown Editor 不過是因為好玩，過後自己並不曾使用，便至於荒疏了，因為「自己使用是一個很重要的原則」。 選擇 Markdown 便是選擇自由，選擇不受制於編輯器的自由，因為任何一個文本輸入框都可以成為你的 Markdown 編輯器。 正如 Markdown 的作者 John Gruber 所言： A Markdown-formatted document should be publishable as-is, as plain text, without looking like it’s been marked up with tags or formatting instructions… To this end, Markdown’s syntax is comprised entirely of punctuation characters, which punctuation characters have been carefully chosen so as to look like what they mean. E.g., asterisks around a word actually look like emphasis. Markdown lists look like, well, lists. 雖然 Markdown 整體的語法設計並不完美，但並不妨礙它成為當今最流行的文本標記語言。誠如 John Gruber 所說，Markdown 的標記符號確實是精心挑選的（carefully chosen）的，符號本身的表意簡潔明瞭，而需要學習的語法量較少，最是適合文字工作者。 譬如當我們看到**這種強調**的文法時，我們一眼便知道它表示強調，而不必看到渲染後的結果，這也正是 Markdown 的設計初衷。如果你必定要使用一個 Markdown 編輯器才能使用 Markdown 寫作的話，「你可能在用假的 Markdown」。 自然，我並不是排斥 Markdown 編輯器。即使達到了手中無劍心中有劍的境界，亦不妨手持利刃，只是其究竟是否利刃？ 最下者，實時預覽之 Markdown 編輯器。何也？實時預覽一是無用，二是擾人思緒。 編輯器之實時預覽多半與最終呈現效果並不一致，最終的展現效果當是由最終頁的樣式決定的，而這個樣式通常並非實時預覽時的樣式。既是如此，又何必實時預覽。Markdown 是所想即所得，假使預覽，亦只是檢查一下是否有些許不當的標記文法。 更要緊者便是擾人思緒。寫作之時，當專注於內容，而非樣式。不像一般的所見即所得編輯器，Markdown 的實時預覽多半是與寫作輸入框分開的。實時預覽，屏幕便不得不實時刷新，勾引作者去看渲染後的結果，於寫作無益，打擾作者思緒罷了。 次下者，花姿招展文法高亮之 Markdown 編輯器也。這不過是代碼編輯器的通病，用顏色來提示代碼文法固然不錯，但用於 Markdown 則失之偏頗了。顏色是用來提醒代碼文法的，Markdown 卻是寫作之用，這番提醒於寫作無益，亦只是打擾作者思緒罷了。便是有文法高亮，亦當節制，不過灰度上的變化便可。 我個人覺得 GitHub Issues 的輸入框便是很不錯的 Markdown 編輯器。事實上任何一個大小適合的 都是個合格的 Markdown 編輯器，如果再加上一個最終預覽功能的話，便是錦上添花了。GitHub Issues 的輸入框正如此，其預覽功能所顯示的樣式亦是文字最終的呈現效果，最是完美的編輯器。 這樣想來，我之所作編輯器倒不算很壞的編輯器，文法高亮之顏色相當節制，有預覽功能而無實時預覽之擾人。是否應該撿起這最多星之項目呢？可是我已成為了 <textarea> 愛好者，於此種編輯器並無憐惜之情。 最後一點建言。排版，應當是寫作完成之後才需要做的事。寫作需要無拘無束，心無旁騖。便如圖片、鏈接等，可於寫作完成之後再標注，圖片不妨在其處放一個標記符號，鏈接不妨先放在文本框里，不急於與文字對應上。待到文字有成，需要預覽之時，再拾遺補缺。"><script type=application/ld+json>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Posts","item":"https://moonue.com/posts/"},{"@type":"ListItem","position":2,"name":"談談 Markdown 編輯器","item":"https://moonue.com/posts/markdown-syntax-guide/"}]}</script><script type=application/ld+json>{"@context":"https://schema.org","@type":"BlogPosting","headline":"談談 Markdown 編輯器","name":"談談 Markdown 編輯器","description":"多年前，我曾寫過一個 Markdown 編輯器，不過是一時心血來潮，沒有認真打理，亦未作宣傳，不覺間竟成了我 GitHub 上星數最多的一個項目。而我認真寫作的一個 Python Markdown Parser 還未過千星，人心之難測幾何哉。 寫 Markdown Editor 不過是因為好玩，過後自己並不曾使用，便至於荒疏了，因為「自己使用是一個很重要的原則」。 選擇 Markdown 便是選擇自由，選擇不受制於編輯器的自由，因為任何一個文本輸入框都可以成為你的 Markdown 編輯器。 正如 Markdown 的作者 John Gruber 所言： A Markdown-formatted document should be publishable as-is, as plain text, without looking like it’s been marked up with tags or formatting instructions\u0026hellip; To this end, Markdown’s syntax is comprised entirely of punctuation characters, which punctuation characters have been carefully chosen so as to look like what they mean. E.g., asterisks around a word actually look like emphasis. Markdown lists look like, well, lists. 雖然 Markdown 整體的語法設計並不完美，但並不妨礙它成為當今最流行的文本標記語言。誠如 John Gruber 所說，Markdown 的標記符號確實是精心挑選的（carefully chosen）的，符號本身的表意簡潔明瞭，而需要學習的語法量較少，最是適合文字工作者。 譬如當我們看到**這種強調**的文法時，我們一眼便知道它表示強調，而不必看到渲染後的結果，這也正是 Markdown 的設計初衷。如果你必定要使用一個 Markdown 編輯器才能使用 Markdown 寫作的話，「你可能在用假的 Markdown」。 自然，我並不是排斥 Markdown 編輯器。即使達到了手中無劍心中有劍的境界，亦不妨手持利刃，只是其究竟是否利刃？ 最下者，實時預覽之 Markdown 編輯器。何也？實時預覽一是無用，二是擾人思緒。 編輯器之實時預覽多半與最終呈現效果並不一致，最終的展現效果當是由最終頁的樣式決定的，而這個樣式通常並非實時預覽時的樣式。既是如此，又何必實時預覽。Markdown 是所想即所得，假使預覽，亦只是檢查一下是否有些許不當的標記文法。 更要緊者便是擾人思緒。寫作之時，當專注於內容，而非樣式。不像一般的所見即所得編輯器，Markdown 的實時預覽多半是與寫作輸入框分開的。實時預覽，屏幕便不得不實時刷新，勾引作者去看渲染後的結果，於寫作無益，打擾作者思緒罷了。 次下者，花姿招展文法高亮之 Markdown 編輯器也。這不過是代碼編輯器的通病，用顏色來提示代碼文法固然不錯，但用於 Markdown 則失之偏頗了。顏色是用來提醒代碼文法的，Markdown 卻是寫作之用，這番提醒於寫作無益，亦只是打擾作者思緒罷了。便是有文法高亮，亦當節制，不過灰度上的變化便可。 我個人覺得 GitHub Issues 的輸入框便是很不錯的 Markdown 編輯器。事實上任何一個大小適合的 都是個合格的 Markdown 編輯器，如果再加上一個最終預覽功能的話，便是錦上添花了。GitHub Issues 的輸入框正如此，其預覽功能所顯示的樣式亦是文字最終的呈現效果，最是完美的編輯器。 這樣想來，我之所作編輯器倒不算很壞的編輯器，文法高亮之顏色相當節制，有預覽功能而無實時預覽之擾人。是否應該撿起這最多星之項目呢？可是我已成為了 \u003ctextarea\u003e 愛好者，於此種編輯器並無憐惜之情。 最後一點建言。排版，應當是寫作完成之後才需要做的事。寫作需要無拘無束，心無旁騖。便如圖片、鏈接等，可於寫作完成之後再標注，圖片不妨在其處放一個標記符號，鏈接不妨先放在文本框里，不急於與文字對應上。待到文字有成，需要預覽之時，再拾遺補缺。\n","keywords":["Markdown"],"articleBody":"多年前，我曾寫過一個 Markdown 編輯器，不過是一時心血來潮，沒有認真打理，亦未作宣傳，不覺間竟成了我 GitHub 上星數最多的一個項目。而我認真寫作的一個 Python Markdown Parser 還未過千星，人心之難測幾何哉。 寫 Markdown Editor 不過是因為好玩，過後自己並不曾使用，便至於荒疏了，因為「自己使用是一個很重要的原則」。 選擇 Markdown 便是選擇自由，選擇不受制於編輯器的自由，因為任何一個文本輸入框都可以成為你的 Markdown 編輯器。 正如 Markdown 的作者 John Gruber 所言： A Markdown-formatted document should be publishable as-is, as plain text, without looking like it’s been marked up with tags or formatting instructions… To this end, Markdown’s syntax is comprised entirely of punctuation characters, which punctuation characters have been carefully chosen so as to look like what they mean. E.g., asterisks around a word actually look like emphasis. Markdown lists look like, well, lists. 雖然 Markdown 整體的語法設計並不完美，但並不妨礙它成為當今最流行的文本標記語言。誠如 John Gruber 所說，Markdown 的標記符號確實是精心挑選的（carefully chosen）的，符號本身的表意簡潔明瞭，而需要學習的語法量較少，最是適合文字工作者。 譬如當我們看到**這種強調**的文法時，我們一眼便知道它表示強調，而不必看到渲染後的結果，這也正是 Markdown 的設計初衷。如果你必定要使用一個 Markdown 編輯器才能使用 Markdown 寫作的話，「你可能在用假的 Markdown」。 自然，我並不是排斥 Markdown 編輯器。即使達到了手中無劍心中有劍的境界，亦不妨手持利刃，只是其究竟是否利刃？ 最下者，實時預覽之 Markdown 編輯器。何也？實時預覽一是無用，二是擾人思緒。 編輯器之實時預覽多半與最終呈現效果並不一致，最終的展現效果當是由最終頁的樣式決定的，而這個樣式通常並非實時預覽時的樣式。既是如此，又何必實時預覽。Markdown 是所想即所得，假使預覽，亦只是檢查一下是否有些許不當的標記文法。 更要緊者便是擾人思緒。寫作之時，當專注於內容，而非樣式。不像一般的所見即所得編輯器，Markdown 的實時預覽多半是與寫作輸入框分開的。實時預覽，屏幕便不得不實時刷新，勾引作者去看渲染後的結果，於寫作無益，打擾作者思緒罷了。 次下者，花姿招展文法高亮之 Markdown 編輯器也。這不過是代碼編輯器的通病，用顏色來提示代碼文法固然不錯，但用於 Markdown 則失之偏頗了。顏色是用來提醒代碼文法的，Markdown 卻是寫作之用，這番提醒於寫作無益，亦只是打擾作者思緒罷了。便是有文法高亮，亦當節制，不過灰度上的變化便可。 我個人覺得 GitHub Issues 的輸入框便是很不錯的 Markdown 編輯器。事實上任何一個大小適合的 都是個合格的 Markdown 編輯器，如果再加上一個最終預覽功能的話，便是錦上添花了。GitHub Issues 的輸入框正如此，其預覽功能所顯示的樣式亦是文字最終的呈現效果，最是完美的編輯器。 這樣想來，我之所作編輯器倒不算很壞的編輯器，文法高亮之顏色相當節制，有預覽功能而無實時預覽之擾人。是否應該撿起這最多星之項目呢？可是我已成為了 \u003ctextarea\u003e 愛好者，於此種編輯器並無憐惜之情。 最後一點建言。排版，應當是寫作完成之後才需要做的事。寫作需要無拘無束，心無旁騖。便如圖片、鏈接等，可於寫作完成之後再標注，圖片不妨在其處放一個標記符號，鏈接不妨先放在文本框里，不急於與文字對應上。待到文字有成，需要預覽之時，再拾遺補缺。\n","wordCount":"1239","inLanguage":"zh","image":"https://moonue.com/opengraph.webp","datePublished":"2018-05-13T14:02:12+08:00","dateModified":"2018-05-13T14:02:12+08:00","author":{"@type":"Person","name":"Me"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://moonue.com/posts/markdown-syntax-guide/"},"publisher":{"@type":"Organization","name":"美阅","logo":{"@type":"ImageObject","url":"https://moonue.com/favicon.ico"}}}</script></head><body id=top><header class=header><nav class="nav liquid-glass" id=nav-header aria-label=主导航><div class=nav-bar><div class=logo><a href=https://moonue.com/ accesskey=h title="美阅 (Alt + H)" class=site-title-link><span class=logo-text>美阅</span></a><div class=logo-switches><button id=theme-toggle class=theme-toggle accesskey=t title="(Alt + T)" aria-label="Toggle theme">
+<svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+<svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></button></div></div><button class=menu-toggle id=menu-toggle type=button aria-controls=menu aria-expanded=false aria-label=打开主菜单>
+<span class=menu-toggle__line aria-hidden=true></span>
+<span class="menu-toggle__line menu-toggle__line--middle" aria-hidden=true></span>
+<span class=menu-toggle__line aria-hidden=true></span></button></div><ul id=menu class=menu><li class=liquid-glass-indicator id=menu-indicator aria-hidden=true></li><li><a href=https://moonue.com/posts/ title=文章><span>文章</span></a></li><li><a href=https://moonue.com/archives/ title=归档><span>归档</span></a></li><li><a href=https://moonue.com/categories/ title=分类><span>分类</span></a></li><li><a href=https://moonue.com/tags/ title=标签><span>标签</span></a></li><li><a href=https://moonue.com/about/ title=关于><span>关于</span></a></li><li><a href=https://moonue.com/search/ title="搜索 (Alt + /)" accesskey=/><span>搜索</span></a></li></ul></nav></header><main class=main><article class=post-single><header class=post-header><h1 class="post-title entry-hint-parent">談談 Markdown 編輯器</h1><div class=post-meta><span title='2018-05-13 14:02:12 +0800 CST'>2018 年 5 月 13 日</span>&nbsp;·&nbsp;<span>3 分钟</span>&nbsp;·&nbsp;<span>1239 字</span>&nbsp;·&nbsp;<span><span id=twikoo_visitors>...</span> 阅读</span></div></header><div class="post-content md-content"><p>多年前，我曾寫過一個 Markdown 編輯器，不過是一時心血來潮，沒有認真打理，亦未作宣傳，不覺間竟成了我 GitHub 上星數最多的一個項目。而我認真寫作的一個 Python Markdown Parser 還未過千星，人心之難測幾何哉。 <img loading=lazy src=https://www.moonue.com/wp-content/uploads/2018/05/Markdown.png> 寫 Markdown Editor 不過是因為好玩，過後自己並不曾使用，便至於荒疏了，因為「自己使用是一個很重要的原則」。 選擇 Markdown 便是選擇自由，選擇不受制於編輯器的自由，因為任何一個文本輸入框都可以成為你的 Markdown 編輯器。 正如 Markdown 的作者 John Gruber 所言： A Markdown-formatted document should be publishable as-is, as plain text, without looking like it’s been marked up with tags or formatting instructions&mldr; To this end, Markdown’s syntax is comprised entirely of punctuation characters, which punctuation characters have been carefully chosen so as to look like what they mean. E.g., asterisks around a word actually look like emphasis. Markdown lists look like, well, lists. 雖然 Markdown 整體的語法設計並不完美，但並不妨礙它成為當今最流行的文本標記語言。誠如 John Gruber 所說，Markdown 的標記符號確實是精心挑選的（carefully chosen）的，符號本身的表意簡潔明瞭，而需要學習的語法量較少，最是適合文字工作者。 譬如當我們看到**這種強調**的文法時，我們一眼便知道它表示強調，而不必看到渲染後的結果，這也正是 Markdown 的設計初衷。如果你必定要使用一個 Markdown 編輯器才能使用 Markdown 寫作的話，「你可能在用假的 Markdown」。 自然，我並不是排斥 Markdown 編輯器。即使達到了手中無劍心中有劍的境界，亦不妨手持利刃，只是其究竟是否利刃？ 最下者，實時預覽之 Markdown 編輯器。何也？實時預覽一是無用，二是擾人思緒。 編輯器之實時預覽多半與最終呈現效果並不一致，最終的展現效果當是由最終頁的樣式決定的，而這個樣式通常並非實時預覽時的樣式。既是如此，又何必實時預覽。Markdown 是所想即所得，假使預覽，亦只是檢查一下是否有些許不當的標記文法。 更要緊者便是擾人思緒。寫作之時，當專注於內容，而非樣式。不像一般的所見即所得編輯器，Markdown 的實時預覽多半是與寫作輸入框分開的。實時預覽，屏幕便不得不實時刷新，勾引作者去看渲染後的結果，於寫作無益，打擾作者思緒罷了。 次下者，花姿招展文法高亮之 Markdown 編輯器也。這不過是代碼編輯器的通病，用顏色來提示代碼文法固然不錯，但用於 Markdown 則失之偏頗了。顏色是用來提醒代碼文法的，Markdown 卻是寫作之用，這番提醒於寫作無益，亦只是打擾作者思緒罷了。便是有文法高亮，亦當節制，不過灰度上的變化便可。 我個人覺得 GitHub Issues 的輸入框便是很不錯的 Markdown 編輯器。事實上任何一個大小適合的 <textarea> 都是個合格的 Markdown 編輯器，如果再加上一個最終預覽功能的話，便是錦上添花了。GitHub Issues 的輸入框正如此，其預覽功能所顯示的樣式亦是文字最終的呈現效果，最是完美的編輯器。 這樣想來，我之所作編輯器倒不算很壞的編輯器，文法高亮之顏色相當節制，有預覽功能而無實時預覽之擾人。是否應該撿起這最多星之項目呢？可是我已成為了 <textarea> 愛好者，於此種編輯器並無憐惜之情。 最後一點建言。排版，應當是寫作完成之後才需要做的事。寫作需要無拘無束，心無旁騖。便如圖片、鏈接等，可於寫作完成之後再標注，圖片不妨在其處放一個標記符號，鏈接不妨先放在文本框里，不急於與文字對應上。待到文字有成，需要預覽之時，再拾遺補缺。</p>
+
+
+  </div>
+
+  <footer class="post-footer">
+<div class="post-copyright">
+    <div class="post-copyright-watermark" aria-hidden="true">CC</div>
+    <div class="post-copyright-main">
+        <div class="post-copyright-title">談談 Markdown 編輯器</div>
+        <a class="post-copyright-url" href="https://moonue.com/posts/markdown-syntax-guide/">https://moonue.com/posts/markdown-syntax-guide/</a>
+    </div>
+    <div class="post-copyright-meta">
+        <div class="post-copyright-item">
+            <span class="post-copyright-label">本文作者</span>
+            <span class="post-copyright-val">Me</span>
+        </div>
+        <div class="post-copyright-item">
+            <span class="post-copyright-label">发布于</span>
+            <span class="post-copyright-val">2018 年 5 月 13 日</span>
+        </div>
+        <div class="post-copyright-item">
+            <span class="post-copyright-label">许可协议</span>
+            <span class="post-copyright-val"><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a></span>
+        </div>
+    </div>
+    <div class="post-copyright-note">
+        转载或引用本文时请遵守许可协议，注明出处，不得用于商业用途，并以相同方式共享。
+    </div>
+</div>
+
+    <ul class="post-tags">
+      <li><a href="https://moonue.com/tags/markdown/">Markdown</a></li>
+    </ul>
+<nav class="paginav">
+  <a class="prev" href="https://moonue.com/posts/just-color-picker-tool/">
+    <span class="title">« 上一页</span>
+    <span>颜色识别工具Just Color Picker</span>
+  </a>
+</nav>
+
+
+<div class="share-box">
+    <ul class="share-buttons">
+        
+        <li>
+            <a class="share-btn share-wechat" href="javascript:void(0);" onclick="toggleWechatQr(event)" title="分享到微信" aria-label="分享到微信">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M8.5 2C4.36 2 1 4.91 1 8.5c0 1.99.96 3.78 2.5 5l-.75 2.5 2.85-1.42c.86.27 1.83.42 2.9.42.3 0 .59-.02.88-.06-.23-.62-.38-1.28-.38-1.94 0-3.31 3.13-6 7-6 .48 0 .94.04 1.39.12C16.3 4.29 12.72 2 8.5 2zm-2.25 4a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zm4.5 0a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM16 9c-3.31 0-6 2.24-6 5s2.69 5 6 5c.81 0 1.57-.14 2.26-.38l2.24 1.13-.59-1.97C21.05 16.78 22 15.48 22 14c0-2.76-2.69-5-6-5zm-1.75 3a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm3.5 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+                </svg>
+            </a>
+            <div id="wechat-qr-popup" class="wechat-qr-popup" style="display: none;">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https%3a%2f%2fmoonue.com%2fposts%2fmarkdown-syntax-guide%2f" alt="微信扫一扫分享" width="140" height="140">
+                <span>微信扫一扫分享</span>
+            </div>
+        </li>
+
+        
+        <li>
+            <a class="share-btn share-qq" target="_blank" rel="noopener noreferrer" title="分享到 QQ" aria-label="分享到 QQ"
+                href="https://connect.qq.com/widget/shareqq/index.html?url=https%3a%2f%2fmoonue.com%2fposts%2fmarkdown-syntax-guide%2f&title=%e8%ab%87%e8%ab%87%20Markdown%20%e7%b7%a8%e8%bc%af%e5%99%a8&summary=">
+                <svg viewBox="0 0 1024 1024" width="22" height="22">
+                    <path fill="#2B2B2B" d="M822.4 693.3c-17.6-56.6-47.5-127.3-64.4-149.2-22.3-29-37.4-25.2-46.7-19.7-27.1 16-17.7 78.4-17.7 78.4s32.6 150.3-25.8 200.7c-58.4 50.4-156.4 50.4-156.4 50.4s-98 0-156.4-50.4c-58.4-50.4-25.8-200.7-25.8-200.7s9.4-62.4-17.7-78.4c-9.3-5.5-24.4-9.3-46.7 19.7-16.9 21.9-46.8 92.6-64.4 149.2-22.9 73.8 2.6 98.7 20.8 107.5 18.2 8.8 80.9 28.1 129.8 17.6 18.2 13 47.9 22.9 83.1 27.6-32.2 12.5-62.9 33.3-62.9 61.9 0 35.8 53.6 57.6 139.5 57.6s139.5-21.8 139.5-57.6c0-28.6-30.7-49.4-62.9-61.9 35.2-4.7 64.9-14.6 83.1-27.6 48.9 10.5 111.6-8.8 129.8-17.6 18.2-8.8 43.7-33.7 20.8-107.5z"/>
+                    <path fill="#F8B62D" d="M371.7 879.9c0 0-51.5 5.2-74.9 36.4-23.4 31.2 5.2 57.2 26 57.2s83.2-10.4 104-36.4c20.8-26 5.2-57.2-55.1-57.2zM652.3 879.9c0 0 51.5 5.2 74.9 36.4 23.4 31.2-5.2 57.2-26 57.2s-83.2-10.4-104-36.4c-20.8-26-5.2-57.2 55.1-57.2z"/>
+                    <path fill="#2B2B2B" d="M512 85.3c-141.4 0-208 127.3-208 283.7 0 71.9 20.8 127.6 49.9 164.2 8.8 11.1 22.9 17.5 37.1 17.5h242c14.2 0 28.3-6.4 37.1-17.5 29.1-36.6 49.9-92.3 49.9-164.2 0-156.4-66.6-283.7-208-283.7z"/>
+                    <path fill="#FFFFFF" d="M512 546.1c-115.1 0-184.3 64.7-184.3 177.3 0 94.7 67.2 147.2 184.3 147.2s184.3-52.5 184.3-147.2c0-112.6-69.2-177.3-184.3-177.3z"/>
+                    <path fill="#E53935" d="M685.9 448c-32.2-22.9-105-38.4-173.9-38.4s-141.7 15.5-173.9 38.4c-35.3 25.1-41.6 62.4-41.6 62.4s27.1-20.8 77-20.8c58.2 0 114.3 15.6 138.5 15.6s80.3-15.6 138.5-15.6c49.9 0 77 20.8 77 20.8s-6.3-37.3-41.6-62.4z"/>
+                    <path fill="#E53935" d="M589.9 486.4l-41.6 133.1 66.6 33.3 54.1-124.8c-24.2-24.8-79.1-41.6-79.1-41.6z"/>
+                    <ellipse fill="#2B2B2B" cx="442" cy="275" rx="18" ry="32"/>
+                    <ellipse fill="#FFFFFF" cx="448" cy="265" rx="6" ry="12"/>
+                    <ellipse fill="#2B2B2B" cx="582" cy="275" rx="18" ry="32"/>
+                    <ellipse fill="#FFFFFF" cx="588" cy="265" rx="6" ry="12"/>
+                    <path fill="#F8B62D" d="M512 332.8c-45.8 0-83.2 18.7-83.2 41.6 0 22.9 37.4 52 83.2 52s83.2-29.1 83.2-52c0-22.9-37.4-41.6-83.2-41.6z"/>
+                </svg>
+            </a>
+        </li>
+
+        
+        <li>
+            <a class="share-btn share-x" target="_blank" rel="noopener noreferrer" title="分享到 X" aria-label="分享到 X"
+                href="https://x.com/intent/tweet/?text=%e8%ab%87%e8%ab%87%20Markdown%20%e7%b7%a8%e8%bc%af%e5%99%a8&url=https%3a%2f%2fmoonue.com%2fposts%2fmarkdown-syntax-guide%2f">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+            </a>
+        </li>
+
+        
+        <li>
+            <a class="share-btn share-weibo" target="_blank" rel="noopener noreferrer" title="分享到微博" aria-label="分享到微博"
+                href="https://service.weibo.com/share/share.php?url=https%3a%2f%2fmoonue.com%2fposts%2fmarkdown-syntax-guide%2f&title=%e8%ab%87%e8%ab%87%20Markdown%20%e7%b7%a8%e8%bc%af%e5%99%a8">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor">
+                    <path d="M10.09 17.55c-3.5 0-6.33-2.07-6.33-4.63 0-2.55 2.83-4.62 6.33-4.62s6.33 2.07 6.33 4.62c0 2.56-2.83 4.63-6.33 4.63zm8.97-6.19c-.43-.14-.73-.24-.51-.81.47-1.25.52-2.33.05-3.09-.89-1.42-3.32-1.34-6.04-.04-.61.29-.44-.19-.38-.47.24-1.09.07-2-.59-2.55-1.47-1.24-4.88.24-7.61 3.3C1.61 10.43 1 12.91 1 14.92c0 3.73 4.77 6.08 9.47 6.08 6.16 0 10.23-3.6 10.23-6.47 0-1.74-1.47-2.73-1.64-3.17zm2.42-4.84c-.66-.75-1.63-1.07-2.58-.96-.3.04-.51.31-.47.61.04.3.31.51.61.47.62-.07 1.25.13 1.68.62.43.48.56 1.13.39 1.74-.08.29.09.59.38.67.29.08.59-.09.67-.38.27-.92.07-1.92-.68-2.77zm1.63-1.84c-1.32-1.49-3.24-2.12-5.13-1.91-.32.04-.54.33-.5.65.04.32.33.54.65.5 1.51-.17 3.03.33 4.08 1.52.84.95 1.09 2.22.75 3.42-.09.31.09.63.4.72.31.09.63-.09.72-.4.43-1.52.11-3.14-.97-4.5z"/>
+                </svg>
+            </a>
+        </li>
+    </ul>
+</div>
+
+<script>
+function toggleWechatQr(e) {
+    e.stopPropagation();
+    var popup = document.getElementById("wechat-qr-popup");
+    if (popup) {
+        popup.style.display = (popup.style.display === "none" || popup.style.display === "") ? "flex" : "none";
+    }
+}
+document.addEventListener("click", function(e) {
+    var popup = document.getElementById("wechat-qr-popup");
+    if (popup && popup.style.display !== "none" && !popup.contains(e.target)) {
+        popup.style.display = "none";
+    }
+});
+</script>
+
+  </footer><div class="comments-wrapper" id="comments-section">
+    <div class="comments-header">
+        <h3 class="comments-title">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -2px; margin-right: 6px;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            评论与讨论
+        </h3>
+    </div>
+    <div class="comments-body">
+        <div id="tcomment"></div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/twikoo@1.6.41/dist/twikoo.all.min.js"></script>
+<script>
+    twikoo.init({
+        envId: "https://twikoo.tenmeng.com",
+        el: '#tcomment',
+        region: "ap-shanghai",
+        path: location.pathname,
+    });
+</script>
+</article>
+    </main>
+    
+<footer class="footer">
+    <div class="footer-main">
+        <div class="footer-copy">
+            <span>&copy; 2026 <a href="https://moonue.com/">美阅</a></span>
+            <span class="footer-sep">·</span>
+            <span>Powered by <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> & <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener noreferrer" target="_blank">PaperMod</a></span>
+        </div>
+        <nav class="footer-links" aria-label="Footer Navigation">
+            <a href="https://moonue.com/privacy-policy/">Privacy</a>
+            <span class="footer-sep">·</span>
+            <a href="https://moonue.com/copyright-statement/">Copyright</a>
+            <span class="footer-sep">·</span>
+            <a href="https://moonue.com/changelog/">Changelog</a>
+            <span class="footer-sep">·</span>
+            <a href="https://moonue.com/contact/">Contact</a>
+            <span class="footer-sep">·</span>
+            <a href="https://moonue.com/now/">Now</a>
+            <span class="footer-sep">·</span>
+            <a href="https://moonue.com/index.xml" title="RSS 订阅">RSS</a>
+        </nav>
+    </div>
+</footer>
+<a href="#top" id="top-link" class="top-link" aria-label="返回顶部" title="返回顶部 (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-up">
+        <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+</a><script>
+document.addEventListener("DOMContentLoaded", function () {
+  
+  const themeToggle = document.getElementById("theme-toggle");
+  if (themeToggle) {
+    themeToggle.addEventListener("click", function () {
+      const html = document.documentElement;
+      const isDark = html.getAttribute("data-theme") === "dark" || html.classList.contains("dark");
+      const newTheme = isDark ? "light" : "dark";
+      
+      html.setAttribute("data-theme", newTheme);
+      html.dataset.theme = newTheme;
+      
+      if (newTheme === "dark") {
+        html.classList.add("dark");
+        document.body.classList.add("dark");
+      } else {
+        html.classList.remove("dark");
+        document.body.classList.remove("dark");
+      }
+      
+      localStorage.setItem("pref-theme", newTheme);
+    });
+  }
+
+  
+  const nav = document.getElementById("nav-header");
+  const menuIndicator = document.getElementById("menu-indicator");
+  const menu = document.getElementById("menu");
+  const menuToggle = document.getElementById("menu-toggle");
+  const topLink = document.getElementById("top-link");
+
+  function onWindowScroll() {
+    const scrollY = window.scrollY || document.documentElement.scrollTop;
+    if (nav) {
+      if (scrollY > 20) {
+        nav.classList.add("is-scrolled");
+      } else {
+        nav.classList.remove("is-scrolled");
+      }
+    }
+    if (topLink) {
+      if (scrollY > 300) {
+        topLink.classList.add("is-visible");
+      } else {
+        topLink.classList.remove("is-visible");
+      }
+    }
+  }
+  window.addEventListener("scroll", onWindowScroll, { passive: true });
+  onWindowScroll();
+
+  
+  if (menu && nav && menuToggle) {
+    function openMobileMenu() {
+      nav.classList.remove("is-scrolled");
+      nav.classList.add("menu-open");
+      document.body.classList.add("nav-menu-open");
+      menuToggle.setAttribute("aria-expanded", "true");
+      menuToggle.setAttribute("aria-label", "关闭主菜单");
+    }
+
+    function closeMobileMenu() {
+      nav.classList.remove("menu-open");
+      document.body.classList.remove("nav-menu-open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "打开主菜单");
+      onWindowScroll();
+    }
+
+    function toggleMobileMenu() {
+      if (nav.classList.contains("menu-open")) {
+        closeMobileMenu();
+      } else {
+        openMobileMenu();
+      }
+    }
+
+    menuToggle.addEventListener("click", function (e) {
+      e.stopPropagation();
+      toggleMobileMenu();
+    });
+
+    
+    menu.addEventListener("click", function (e) {
+      if (e.target.closest("a")) {
+        closeMobileMenu();
+      }
+    });
+
+    
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("menu-open")) {
+        closeMobileMenu();
+      }
+    });
+
+    
+    window.addEventListener("resize", function () {
+      if (window.innerWidth > 720 && nav.classList.contains("menu-open")) {
+        closeMobileMenu();
+      }
+    });
+  }
+
+  
+  if (menu && menuIndicator) {
+    const menuLinks = menu.querySelectorAll("li:not(#menu-indicator) a");
+    function moveIndicatorTo(elem) {
+      if (!elem) {
+        menuIndicator.classList.remove("is-visible");
+        return;
+      }
+      const rect = elem.getBoundingClientRect();
+      const parentRect = menu.getBoundingClientRect();
+      const left = rect.left - parentRect.left;
+      menuIndicator.style.width = rect.width + "px";
+      menuIndicator.style.transform = `translateX(${left}px)`;
+      menuIndicator.classList.add("is-visible");
+    }
+
+    const activeLink = menu.querySelector("a.active, a[aria-current=page]");
+    if (activeLink && window.innerWidth > 720) {
+      moveIndicatorTo(activeLink);
+    }
+
+    menuLinks.forEach(function (link) {
+      link.addEventListener("mouseenter", function () {
+        if (window.innerWidth > 720) moveIndicatorTo(link);
+      });
+    });
+
+    menu.addEventListener("mouseleave", function () {
+      if (window.innerWidth > 720) {
+        if (activeLink) {
+          moveIndicatorTo(activeLink);
+        } else {
+          menuIndicator.classList.remove("is-visible");
+        }
+      }
+    });
+  }
+
+  
+  document.querySelectorAll(".post-content .highlight").forEach(function (block) {
+    if (!block.querySelector(".code-window-bar")) {
+      const bar = document.createElement("div");
+      bar.className = "code-window-bar";
+      bar.innerHTML = '<div class="code-window-traffic"><span class="code-window-dot code-window-dot-red"></span><span class="code-window-dot code-window-dot-yellow"></span><span class="code-window-dot code-window-dot-green"></span></div>';
+      block.insertBefore(bar, block.firstChild);
+    }
+  });
+
+  
+  const panel = document.getElementById("toc-panel"),
+        toggle = document.getElementById("toc-toggle");
+  if (panel) {
+    const links = Array.from(panel.querySelectorAll('a[href^="#"]'));
+    const mobileQuery = window.matchMedia("(max-width: 1179px)");
+
+    function toggleMenu(open) {
+      const isMobileOpen = mobileQuery.matches && open;
+      panel.classList.toggle("is-open", isMobileOpen);
+      if (toggle) {
+        toggle.setAttribute("aria-expanded", String(isMobileOpen));
+        toggle.setAttribute("aria-label", isMobileOpen ? "关闭文章目录" : "打开文章目录");
+      }
+      if (isMobileOpen) requestAnimationFrame(updateActive);
+    }
+
+    if (toggle) {
+      toggle.addEventListener("click", function (e) {
+        e.stopPropagation();
+        toggleMenu(!panel.classList.contains("is-open"));
+      });
+    }
+
+    document.addEventListener("click", function (e) {
+      if (!mobileQuery.matches || !panel.classList.contains("is-open")) return;
+      if (panel.contains(e.target) || (toggle && toggle.contains(e.target))) return;
+      toggleMenu(false);
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && panel.classList.contains("is-open")) {
+        toggleMenu(false);
+        if (toggle) toggle.focus();
+      }
+    });
+
+    links.forEach(function (link) {
+      link.addEventListener("click", function (e) {
+        const href = link.getAttribute("href");
+        if (href && href.startsWith("#")) {
+          const targetId = decodeURIComponent(href.slice(1));
+          const targetElem = document.getElementById(targetId) || document.getElementById(href.slice(1));
+          if (targetElem) {
+            e.preventDefault();
+            const headerOffset = 84;
+            const elementPosition = targetElem.getBoundingClientRect().top;
+            const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+            window.scrollTo({
+              top: offsetPosition,
+              behavior: "smooth"
+            });
+            history.pushState(null, null, href);
+          }
+        }
+        if (mobileQuery.matches) toggleMenu(false);
+      });
+    });
+
+    const headings = links.map(function (link) {
+      const href = link.getAttribute("href") || "";
+      try {
+        const id = decodeURIComponent(href.slice(1));
+        const el = document.getElementById(id) || document.getElementById(href.slice(1));
+        return el ? { heading: el, link: link } : null;
+      } catch (err) {
+        return null;
+      }
+    }).filter(Boolean);
+
+    function updateActive() {
+      if (!headings.length) return;
+      const offset = 120;
+      let current = headings[0];
+      headings.forEach(function (item) {
+        if (item.heading.getBoundingClientRect().top <= offset) {
+          current = item;
+        }
+      });
+
+      links.forEach(function (l) {
+        const isActive = (l === current.link);
+        l.classList.toggle("is-active", isActive);
+        if (isActive) {
+          l.setAttribute("aria-current", "location");
+          
+          const parentLi = l.closest("li");
+          if (parentLi) {
+            parentLi.classList.add("is-active-branch");
+          }
+        } else {
+          l.removeAttribute("aria-current");
+        }
+      });
+    }
+
+    let ticking = 0;
+    function onScroll() {
+      if (ticking) return;
+      ticking = requestAnimationFrame(function () {
+        ticking = 0;
+        updateActive();
+      });
+    }
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
+    window.addEventListener("hashchange", updateActive);
+    setTimeout(updateActive, 150);
+  }
+
+  
+  if (topLink) {
+    topLink.addEventListener("click", function (e) {
+      e.preventDefault();
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  }
+});
+</script>
+
+</body>
+
+</html>

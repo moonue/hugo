@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>7-Zip on 美阅</title>
+    <link>https://moonue.com/tags/7-zip/</link>
+    <description>Recent content in 7-Zip on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 22 May 2018 23:20:05 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/7-zip/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>今天来聊聊7-Zip，我的御用解压软件</title>
+      <link>https://moonue.com/posts/7-zip-archive-manager/</link>
+      <pubDate>Tue, 22 May 2018 23:20:05 +0800</pubDate>
+      <guid>https://moonue.com/posts/7-zip-archive-manager/</guid>
+      <description>&lt;p&gt;&lt;img alt=&#34;175223-64b7b257ebc1f&#34; loading=&#34;lazy&#34; src=&#34;https://tt.tenmeng.com/moon/2023/03/175223-64b7b257ebc1f.jpg&#34;&gt;&lt;/p&gt;
+&lt;p&gt;说起解压软件，我首先推荐的就是这款7-Zip解压软件，非常好用。很早前，我是采用winrar这款解压软件，当时还是破解版的软件，用着也很好，但是接触的多了，记得有一次，无意中认识到了7-Zip。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

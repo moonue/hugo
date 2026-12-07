@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Sublime Text 4 on 美阅</title>
+    <link>https://moonue.com/tags/sublime-text-4/</link>
+    <description>Recent content in Sublime Text 4 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 16 Aug 2021 16:45:21 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/sublime-text-4/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sublime Text 4 免费激活以及汉化</title>
+      <link>https://moonue.com/posts/sublime-text-4-setup-guide/</link>
+      <pubDate>Mon, 16 Aug 2021 16:45:21 +0800</pubDate>
+      <guid>https://moonue.com/posts/sublime-text-4-setup-guide/</guid>
+      <description>&lt;p&gt;Sublime Text 是我喜爱的码字软件，最近又发布了新版。Sublime Text 软件越来越稳定了！&lt;/p&gt;
+&lt;p&gt;之前一直用 Sublime Text 码字，可以拿来当 txt 文件编辑，非常好用，新版下载下来，当然最重要的是激活了。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

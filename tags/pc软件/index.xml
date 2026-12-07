@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PC软件 on 美阅</title>
+    <link>https://moonue.com/tags/pc%E8%BD%AF%E4%BB%B6/</link>
+    <description>Recent content in PC软件 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Fri, 23 Sep 2022 07:01:39 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/pc%E8%BD%AF%E4%BB%B6/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>常用 PC 软件下载</title>
+      <link>https://moonue.com/posts/common-pc-software-download-list/</link>
+      <pubDate>Fri, 23 Sep 2022 07:01:39 +0800</pubDate>
+      <guid>https://moonue.com/posts/common-pc-software-download-list/</guid>
+      <description>&lt;p&gt;今天终于迎来了 PC 常用软件下载，下载采用自建&lt;strong&gt;群晖存储&lt;/strong&gt;，搭建在我的群晖上面，用 IDM下载最快可以达到 10M/S，速度还是非常友好的，有些软件我今后会慢慢更新到123网盘直链下载。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

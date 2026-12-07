@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>桌面壁纸 on 美阅</title>
+    <link>https://moonue.com/categories/%E6%A1%8C%E9%9D%A2%E5%A3%81%E7%BA%B8/</link>
+    <description>Recent content in 桌面壁纸 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Fri, 19 Jul 2024 07:34:17 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/categories/%E6%A1%8C%E9%9D%A2%E5%A3%81%E7%BA%B8/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Wallpaper Engine动态桌面壁纸下载</title>
+      <link>https://moonue.com/posts/wallpaper-engine-live-wallpapers/</link>
+      <pubDate>Fri, 19 Jul 2024 07:34:17 +0800</pubDate>
+      <guid>https://moonue.com/posts/wallpaper-engine-live-wallpapers/</guid>
+      <description>&lt;p&gt;今天为大家带来动态桌面壁纸引擎Wallpaper Engine的v2.5最新版下载，桌面壁纸转换和手机版下载。Wallpaper Engine是一款windows系统上的壁纸工具，支持3d，2d动画，视频等动态桌面自定义。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

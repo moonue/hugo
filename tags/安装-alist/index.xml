@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>安装 Alist on 美阅</title>
+    <link>https://moonue.com/tags/%E5%AE%89%E8%A3%85-alist/</link>
+    <description>Recent content in 安装 Alist on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Fri, 23 Dec 2022 18:05:05 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/%E5%AE%89%E8%A3%85-alist/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>群晖 Docker 安装 Alist</title>
+      <link>https://moonue.com/posts/synology-docker-alist-installation/</link>
+      <pubDate>Fri, 23 Dec 2022 18:05:05 +0800</pubDate>
+      <guid>https://moonue.com/posts/synology-docker-alist-installation/</guid>
+      <description>&lt;p&gt;Alist 是我一次在看到 UP 主推荐的时候认识的，当时版本还比较早，安装到我的服务器的时候，用着也并没有惊艳到我，当我的群晖搭建好的时候，就想着多装一点 docker ，这时候看到我的 Docker 就运行了几个项目，又想着再次搭建 Alist，其实在使用的过程中，发现 Alist 并不适合群晖，如果用 VPS 搭建效果会更好，但是如果你没有 VPS ，那还是用群晖搭建，毕竟可以锻炼自己的动手能力。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>电子书 on 美阅</title>
+    <link>https://moonue.com/tags/%E7%94%B5%E5%AD%90%E4%B9%A6/</link>
+    <description>Recent content in 电子书 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 17 Dec 2022 22:43:33 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/%E7%94%B5%E5%AD%90%E4%B9%A6/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Calibre 电子书管理软件最新下载</title>
+      <link>https://moonue.com/posts/calibre-ebook-management-tool/</link>
+      <pubDate>Sat, 17 Dec 2022 22:43:33 +0800</pubDate>
+      <guid>https://moonue.com/posts/calibre-ebook-management-tool/</guid>
+      <description>&lt;h3 id=&#34;软件简介&#34;&gt;软件简介&lt;/h3&gt;
+&lt;p&gt;Calibre 是电子书管理软件，支持 Amazon、Apple、Bookeen、Ectaco、Endless Ideas、Google/HTC、Hanlin Song 设备及格式，功能十分强大。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Stable Diffusion on 美阅</title>
+    <link>https://moonue.com/tags/stable-diffusion/</link>
+    <description>Recent content in Stable Diffusion on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 19 Jun 2023 07:11:00 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/stable-diffusion/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Stable Diffusion 部署教程</title>
+      <link>https://moonue.com/posts/stable-diffusion-webui-tutorial/</link>
+      <pubDate>Mon, 19 Jun 2023 07:11:00 +0800</pubDate>
+      <guid>https://moonue.com/posts/stable-diffusion-webui-tutorial/</guid>
+      <description>&lt;h2 id=&#34;开源的stable-diffusion&#34;&gt;开源的Stable Diffusion&lt;/h2&gt;
+&lt;p&gt;目前AI绘画最火的当属Midjorney和Stable Diffusion，但是由于Midjourney没有开源，因此我们主要分享下Stable Diffusion，后面我们会补充介绍下Midjourney。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

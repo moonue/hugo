@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Just Color Picker on 美阅</title>
+    <link>https://moonue.com/tags/just-color-picker/</link>
+    <description>Recent content in Just Color Picker on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 13 May 2018 14:05:19 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/just-color-picker/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>颜色识别工具Just Color Picker</title>
+      <link>https://moonue.com/posts/just-color-picker-tool/</link>
+      <pubDate>Sun, 13 May 2018 14:05:19 +0800</pubDate>
+      <guid>https://moonue.com/posts/just-color-picker-tool/</guid>
+      <description>&lt;p&gt;今天美阅向大家推荐一款绿色的取色小工具 Just Color Picker ，非常好用，而且很简单，下载完双击运行即可。 &lt;img loading=&#34;lazy&#34; src=&#34;https://www.moonue.com/wp-content/uploads/2018/05/Just-Color-Picker.png&#34;&gt; Just Color Picker绿色中文版是一款非常棒的拾色工具，免费便携式颜色选择器和颜色编辑器，是网页设计师和数字艺术家必备的小工具。Just Color Picker非常容易使用，你只要看到喜欢的颜色，就可以用拾色器进行取色和识别颜色，然后保存，编辑，并将它们组合成美丽的色彩。 官网地址：&lt;a href=&#34;http://annystudio.com/software/colorpicker/&#34;&gt;http://annystudio.com/software/colorpicker/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

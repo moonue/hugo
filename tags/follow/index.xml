@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Follow on 美阅</title>
+    <link>https://moonue.com/tags/follow/</link>
+    <description>Recent content in Follow on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 16 Oct 2024 07:28:49 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/follow/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>探索下一代信息浏览器：Follow的全新体验</title>
+      <link>https://moonue.com/posts/follow-next-gen-rss-reader/</link>
+      <pubDate>Wed, 16 Oct 2024 07:28:49 +0800</pubDate>
+      <guid>https://moonue.com/posts/follow-next-gen-rss-reader/</guid>
+      <description>&lt;p&gt;我在一个月前拿到Follow的内测，前期也在咨询，但是当时Bug比较多，最近看到大量的文章也已经出来了，我也把最近一个月的体验和大家分享一下，开始有人分享的时候，那时候还是界面，没有体验到，感觉非常的精美，但是使用起来之后，感觉很不错，界面很简洁。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>开源音乐 on 美阅</title>
+    <link>https://moonue.com/tags/%E5%BC%80%E6%BA%90%E9%9F%B3%E4%B9%90/</link>
+    <description>Recent content in 开源音乐 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 26 Feb 2022 00:17:20 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/%E5%BC%80%E6%BA%90%E9%9F%B3%E4%B9%90/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>洛雪音乐助手 — 下载歌曲，轻而易举！</title>
+      <link>https://moonue.com/posts/lx-music-desktop-assistant/</link>
+      <pubDate>Sat, 26 Feb 2022 00:17:20 +0800</pubDate>
+      <guid>https://moonue.com/posts/lx-music-desktop-assistant/</guid>
+      <description>&lt;p&gt;洛雪音乐助手桌面版是一款pc端上的音乐播放平台，在洛雪音乐助手中你可以收听到很多免费的歌曲哦，而且洛雪音乐助手在VIP付费歌曲上也是可以听歌的，想要在电脑上听免费的歌快来西西专区下载吧。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>ZLibary on 美阅</title>
+    <link>https://moonue.com/tags/zlibary/</link>
+    <description>Recent content in ZLibary on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 13 Dec 2022 09:19:53 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/zlibary/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>全球最大的书库软件 ZLibary-Android下载</title>
+      <link>https://moonue.com/posts/z-library-official-android-app/</link>
+      <pubDate>Tue, 13 Dec 2022 09:19:53 +0800</pubDate>
+      <guid>https://moonue.com/posts/z-library-official-android-app/</guid>
+      <description>&lt;h3 id=&#34;简介&#34;&gt;简介&lt;/h3&gt;
+&lt;p&gt;号称全球最大的数字图书馆的 ZLibary，相信大家早已不陌生，只可惜因为版权原因，域名总是没过多久就失效，无法直接访问，通过朋友分享的 app ，终于可以使用了，搜索和下载也非常好用，唯一不足的是 app 需要翻墙，不然会连接不上，不过，有希望总是好的，希望这次别再失效了！！&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

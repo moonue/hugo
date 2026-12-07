@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Typora on 美阅</title>
+    <link>https://moonue.com/tags/typora/</link>
+    <description>Recent content in Typora on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 08 Dec 2021 23:28:20 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/typora/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Typora付费之后的替代品</title>
+      <link>https://moonue.com/posts/typora-markdown-editor/</link>
+      <pubDate>Wed, 08 Dec 2021 23:28:20 +0800</pubDate>
+      <guid>https://moonue.com/posts/typora-markdown-editor/</guid>
+      <description>&lt;p&gt;一直用 Sublime 搭配 OmniMarkupPreviewer使用，其实很早有大神建议Markdown使用简码，而不是使用Typora的这种所见即所得的方式码字。但是使用Typora之后还是觉得所见即所得的方式比较好，可能是码字的人很想看到自己的作品吧！&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

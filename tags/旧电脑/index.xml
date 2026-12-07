@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>旧电脑 on 美阅</title>
+    <link>https://moonue.com/tags/%E6%97%A7%E7%94%B5%E8%84%91/</link>
+    <description>Recent content in 旧电脑 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Fri, 23 Dec 2022 15:15:50 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/%E6%97%A7%E7%94%B5%E8%84%91/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>我的老旧笔记本安装（升级）黑群晖 7.1</title>
+      <link>https://moonue.com/posts/install-synology-dsm-7-1-laptop/</link>
+      <pubDate>Fri, 23 Dec 2022 15:15:50 +0800</pubDate>
+      <guid>https://moonue.com/posts/install-synology-dsm-7-1-laptop/</guid>
+      <description>&lt;p&gt;很多人家里都有一款老电脑，我的是联想G460笔记本，买它的时候是十年前了，但是现在它有重新焕发了新生。这次就教大家安装黑群晖 。之前我也用这台电脑安装过黑群晖，当时是好像是 DSM 5.6，总体体验并不太好。这次安装的是群晖7.1最新的群晖系统，体验立马就上去了。从此爱上了我的黑群晖，而且折腾的非常多，越折腾，越快乐，而且群晖系统有很多好玩的地方，如果你和我一样喜欢折腾，那就赶紧加入黑群晖的大家庭吧！&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

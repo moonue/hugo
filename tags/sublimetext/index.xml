@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>SublimeText on 美阅</title>
+    <link>https://moonue.com/tags/sublimetext/</link>
+    <description>Recent content in SublimeText on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 16 Aug 2021 18:21:43 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/sublimetext/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Markdown的完美组合SublimeText &#43; OmniMarkupPreviewer</title>
+      <link>https://moonue.com/posts/markdown-sublime-text-previewer/</link>
+      <pubDate>Mon, 16 Aug 2021 18:21:43 +0800</pubDate>
+      <guid>https://moonue.com/posts/markdown-sublime-text-previewer/</guid>
+      <description>&lt;p&gt;码字多的，一定喜欢 Markdown 语法，简单的代码，让文章瞬间排版的欣喜，又有谁不爱呢？用惯了各种软件，最后还是用SublimeText + OmniMarkupPreviewer，这套完美组合。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

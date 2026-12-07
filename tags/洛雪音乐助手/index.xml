@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>洛雪音乐助手 on 美阅</title>
+    <link>https://moonue.com/tags/%E6%B4%9B%E9%9B%AA%E9%9F%B3%E4%B9%90%E5%8A%A9%E6%89%8B/</link>
+    <description>Recent content in 洛雪音乐助手 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 13 May 2024 23:10:54 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/%E6%B4%9B%E9%9B%AA%E9%9F%B3%E4%B9%90%E5%8A%A9%E6%89%8B/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>洛雪音乐助手免费下载全平台的好音乐软件</title>
+      <link>https://moonue.com/posts/cross-platform-music-apps/</link>
+      <pubDate>Mon, 13 May 2024 23:10:54 +0800</pubDate>
+      <guid>https://moonue.com/posts/cross-platform-music-apps/</guid>
+      <description>&lt;h3 id=&#34;前言&#34;&gt;&lt;strong&gt;前言&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;洛雪音乐助手，一个基于 Electron + Vue 开发的音乐软件。&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;洛雪音乐助手&#34; loading=&#34;lazy&#34; src=&#34;https://t.tenmeng.com:1800/i/2024/05/13/66422d97b4446.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;这是一款截止2024年最好的免费听歌下载软件，目前作者已经开源了，只需要更换音源就可以免费听歌下载歌曲，目前有安卓版本和PC版本，非常的好用，是我测试目前最好用的音乐下载工具。当然，你也可以在线听歌，关键是支持几乎全平台的音乐库。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

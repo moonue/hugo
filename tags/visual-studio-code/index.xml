@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Visual Studio Code on 美阅</title>
+    <link>https://moonue.com/tags/visual-studio-code/</link>
+    <description>Recent content in Visual Studio Code on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Fri, 20 Aug 2021 01:38:45 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/visual-studio-code/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Visual Studio code下载、安装、汉化教程</title>
+      <link>https://moonue.com/posts/vscode-download-and-setup-guide/</link>
+      <pubDate>Fri, 20 Aug 2021 01:38:45 +0800</pubDate>
+      <guid>https://moonue.com/posts/vscode-download-and-setup-guide/</guid>
+      <description>&lt;p&gt;我平常会写一些 Markdown ，用的是&lt;a href=&#34;https://www.moonue.com/08/1124/&#34;&gt;Sublime&lt;/a&gt;，我认为Sublime的优点在于轻便，软件尺寸小，打开响应快，同时它的配色我也很喜欢。&lt;br&gt;
+vscode 功能强大，微软出品，同样也可以用来写代码。&lt;br&gt;
+萝卜白菜，各有所爱，我认为你应该都简单试用下，然后来决定用哪个。&lt;br&gt;
+工具只是辅助，用的顺手就好，或许代码才是核心。&lt;br&gt;
+所以今天向大家推荐一下这款微软的良心出品 Visual Studio code（简称vsc）&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

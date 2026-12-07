@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Notion on 美阅</title>
+    <link>https://moonue.com/tags/notion/</link>
+    <description>Recent content in Notion on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 19 Sep 2024 07:28:14 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/notion/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>免费申请Notion教育Plus计划白嫖Notion图表且不限文件大小</title>
+      <link>https://moonue.com/posts/notion-plus-unlimited-uploads/</link>
+      <pubDate>Thu, 19 Sep 2024 07:28:14 +0800</pubDate>
+      <guid>https://moonue.com/posts/notion-plus-unlimited-uploads/</guid>
+      <description>&lt;p&gt;之前一直用的Notion的免费版本，现在也支持汉化版本了，上个月Notion发布了Notion图表功能，免费用户只能创建一个图表，已经满足不了我的需求，然后就找到低成本的方案，使用ac.cn邮箱免费升级到教育Plus计划。今天我就把这个方案分享给大家。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

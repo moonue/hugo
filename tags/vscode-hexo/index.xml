@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>VScode Hexo on 美阅</title>
+    <link>https://moonue.com/tags/vscode-hexo/</link>
+    <description>Recent content in VScode Hexo on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 23 Apr 2023 00:00:00 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/vscode-hexo/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>VScode侧边栏左下角，如何开启 NPM 脚本</title>
+      <link>https://moonue.com/posts/vscode-enable-npm-scripts/</link>
+      <pubDate>Sun, 23 Apr 2023 00:00:00 +0800</pubDate>
+      <guid>https://moonue.com/posts/vscode-enable-npm-scripts/</guid>
+      <description>&lt;p&gt;第一步：点击进入设置&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;img&#34; loading=&#34;lazy&#34; src=&#34;https://p.tenmeng.com/i/2025/04/03/67edc67b7c9f1.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;第二步：用户——&amp;gt;扩展——&amp;gt;Npm,依次设置三个地方&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;img&#34; loading=&#34;lazy&#34; src=&#34;https://p.tenmeng.com/i/2025/04/03/67edc6793a49f.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;第三步：重启VScode，点开项目中的package.json，&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

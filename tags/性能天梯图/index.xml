@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>性能天梯图 on 美阅</title>
+    <link>https://moonue.com/tags/%E6%80%A7%E8%83%BD%E5%A4%A9%E6%A2%AF%E5%9B%BE/</link>
+    <description>Recent content in 性能天梯图 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 30 Apr 2020 07:04:08 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/%E6%80%A7%E8%83%BD%E5%A4%A9%E6%A2%AF%E5%9B%BE/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>有了性能天梯图，今后购买电脑和手机都方便了</title>
+      <link>https://moonue.com/posts/cpu-gpu-performance-hierarchy-charts/</link>
+      <pubDate>Thu, 30 Apr 2020 07:04:08 +0800</pubDate>
+      <guid>https://moonue.com/posts/cpu-gpu-performance-hierarchy-charts/</guid>
+      <description>&lt;p&gt;昨天看到驱家论坛上已经重新做了天梯图，而且不仅有显卡，还有CPU、 手机的性能及拍照性能，拍照性能是调取的DxO综合榜，真的是太方便了。&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://www.moonue.com/wp-content/uploads/2020/04/moonue_2020-04-30_07-03-32-1024x749.png&#34;&gt;&lt;/p&gt;
+&lt;p&gt;至于为什么这么说，前天我给朋友装adobe pr ，也不知道是哪个商家说现在大家都在使用windows 7 ，windows 10电脑不好使，而且对于游戏优化的不好。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Cal­i­bre on 美阅</title>
+    <link>https://moonue.com/tags/calibre/</link>
+    <description>Recent content in Cal­i­bre on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 28 Nov 2022 23:52:09 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/calibre/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>群晖 nas 搭建个人图书馆一(calibre-web 环境搭建)</title>
+      <link>https://moonue.com/posts/synology-nas-calibre-web-setup/</link>
+      <pubDate>Mon, 28 Nov 2022 23:52:09 +0800</pubDate>
+      <guid>https://moonue.com/posts/synology-nas-calibre-web-setup/</guid>
+      <description>&lt;h2 id=&#34;功能简介&#34;&gt;功能简介&lt;/h2&gt;
+&lt;p&gt;平时喜欢搜集网络上的精品电子书，那么管理成为了一个问题，放在硬盘的一堆电子书文件，想看也不知道看哪本，正好安装了黑群晖，了解到 Cal­i­bre web 这样的一个开源项目，于是就完成了这样的项目搭建。功能包括：&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

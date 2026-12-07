@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>电视 on 美阅</title>
+    <link>https://moonue.com/tags/%E7%94%B5%E8%A7%86/</link>
+    <description>Recent content in 电视 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 15 Sep 2024 07:34:37 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/%E7%94%B5%E8%A7%86/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>使用Android原生开发的电视直播软件——我的电视</title>
+      <link>https://moonue.com/posts/android-native-e-ink-reader/</link>
+      <pubDate>Sun, 15 Sep 2024 07:34:37 +0800</pubDate>
+      <guid>https://moonue.com/posts/android-native-e-ink-reader/</guid>
+      <description>&lt;p&gt;很多网友留言谈到电视直播软件，不只是大家，我也想找一款稳定的电视直播软件，现在直播电视的软件也是有两个趋势，一个是通过微信，抖音直播的电视台，例如CCTV这种，但是这种有个限制，就是很多电视台看不了，只给你那么几个台直播。类似抖音看短视频解说的电影，但是你要看原版的电影，你得去爱奇艺交会员。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

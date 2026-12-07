@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>下载 on 美阅</title>
+    <link>https://moonue.com/categories/%E4%B8%8B%E8%BD%BD/</link>
+    <description>Recent content in 下载 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 07 Apr 2025 23:01:30 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/categories/%E4%B8%8B%E8%BD%BD/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>下载网盘资源，夸克网盘的最佳提取插件</title>
+      <link>https://moonue.com/posts/quark-pan-resource-extractor-plugin/</link>
+      <pubDate>Mon, 07 Apr 2025 23:01:30 +0800</pubDate>
+      <guid>https://moonue.com/posts/quark-pan-resource-extractor-plugin/</guid>
+      <description>&lt;p&gt;之前网盘下载，大部分都是采用阿里云盘，以及百度网盘下载，但是由于百度和阿里都是最先进的技术手段，加上版权的大棒，让我们很多采用的下载网盘，纷纷另辟蹊径，开始把重心的下载地址放到了夸克网盘。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>免费神器NDM！支持多协议下载，IDM最佳的替代神器</title>
+      <link>https://moonue.com/posts/neat-download-manager-multi-protocol/</link>
+      <pubDate>Fri, 27 Sep 2024 07:38:04 +0800</pubDate>
+      <guid>https://moonue.com/posts/neat-download-manager-multi-protocol/</guid>
+      <description>&lt;p&gt;缘起最近下载文件，老是会跳出弹窗，原来是Internet Download Manager识别了软件是破解版本。一下载就会弹出提示框，软件下载链接错误，然后就是提示需要升级之类的。这款软件用了两三年了，真的用的很好，但是一直用的也没有问题，时过境迁，但又无能为力，毕竟软件是需要付费的。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>BT软件哪家强，这一款qbittorrent是你的不二之选</title>
+      <link>https://moonue.com/posts/qbittorrent-best-bt-downloader/</link>
+      <pubDate>Wed, 25 Sep 2024 07:26:40 +0800</pubDate>
+      <guid>https://moonue.com/posts/qbittorrent-best-bt-downloader/</guid>
+      <description>&lt;p&gt;作为广受玩家喜爱的下载平台之一，BT是很多人喜爱的下载方式，它是众多软件爱好者的福音，&lt;/p&gt;
+&lt;p&gt;当然除了bt也有一些确实优秀的下载方式，电驴、迅雷等，但是它们也有各自的问题和限制，需要我们不断地探索和寻找更好的下载方式。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

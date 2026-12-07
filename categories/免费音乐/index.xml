@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>免费音乐 on 美阅</title>
+    <link>https://moonue.com/categories/%E5%85%8D%E8%B4%B9%E9%9F%B3%E4%B9%90/</link>
+    <description>Recent content in 免费音乐 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Fri, 27 Dec 2024 07:38:51 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/categories/%E5%85%8D%E8%B4%B9%E9%9F%B3%E4%B9%90/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>音源大更新，落雪音乐下载</title>
+      <link>https://moonue.com/posts/lx-music-sources-update-download/</link>
+      <pubDate>Fri, 27 Dec 2024 07:38:51 +0800</pubDate>
+      <guid>https://moonue.com/posts/lx-music-sources-update-download/</guid>
+      <description>&lt;p&gt;最近没有更新美阅的文章了，时间感觉不知不觉就过了一个月了，当然今天给大家分享几个不错的落雪音源，朴素的分享，从上次一次分享几十个音乐的软件，发现真正我们用的其实就那么几个，最好用的还是落雪音乐，从软件下载的角度，落雪音源目前是最好的第三方音乐软件最好的补充版本。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

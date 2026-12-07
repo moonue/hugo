@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>密码管理器 on 美阅</title>
+    <link>https://moonue.com/categories/%E5%AF%86%E7%A0%81%E7%AE%A1%E7%90%86%E5%99%A8/</link>
+    <description>Recent content in 密码管理器 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 03 Nov 2024 22:35:57 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/categories/%E5%AF%86%E7%A0%81%E7%AE%A1%E7%90%86%E5%99%A8/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bitwarden 所到之处，皆是安全！</title>
+      <link>https://moonue.com/posts/bitwarden-password-manager-guide/</link>
+      <pubDate>Sun, 03 Nov 2024 22:35:57 +0800</pubDate>
+      <guid>https://moonue.com/posts/bitwarden-password-manager-guide/</guid>
+      <description>&lt;p&gt;说起密码管理软件，不得不说我也是找了很久才找到这款开源的密码管理软件，它实现了我记密码太多不方便记忆的问题，喜欢上网的人，都遇到过注册账号的问题，当然现在也有很多网站开始使用一个账号，多个网站进行授权登陆的方式。但是始终让我记密码，是个真的很麻烦的问题。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

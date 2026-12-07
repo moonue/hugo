@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>X-Ui on 美阅</title>
+    <link>https://moonue.com/tags/x-ui/</link>
+    <description>Recent content in X-Ui on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 22 Dec 2022 22:23:35 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/x-ui/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>X-ui 可视化面板安装和使用教程</title>
+      <link>https://moonue.com/posts/x-ui-panel-install-and-usage/</link>
+      <pubDate>Thu, 22 Dec 2022 22:23:35 +0800</pubDate>
+      <guid>https://moonue.com/posts/x-ui-panel-install-and-usage/</guid>
+      <description>&lt;p&gt;在上外网的时候，总会有人问，如何上外网，其实差的就是梯子，梯子自建或者购买别人的机场，一听说自建，就担心自己的技术不行，其实，现在已经有很多大神，分享了他们的搭建脚本。基本上都可以一键搭建了，非常的简单，搭建完，只需要使用可视化面板，即可完成简单的设置，软件后端，就可以在服务器上面跑起来了。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

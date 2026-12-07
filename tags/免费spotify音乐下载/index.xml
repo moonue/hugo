@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>免费Spotify音乐下载 on 美阅</title>
+    <link>https://moonue.com/tags/%E5%85%8D%E8%B4%B9spotify%E9%9F%B3%E4%B9%90%E4%B8%8B%E8%BD%BD/</link>
+    <description>Recent content in 免费Spotify音乐下载 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 09 Oct 2022 00:13:27 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/%E5%85%8D%E8%B4%B9spotify%E9%9F%B3%E4%B9%90%E4%B8%8B%E8%BD%BD/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Spotify 免费下载音乐的插件</title>
+      <link>https://moonue.com/posts/spotify-playlist-import-export/</link>
+      <pubDate>Sun, 09 Oct 2022 00:13:27 +0800</pubDate>
+      <guid>https://moonue.com/posts/spotify-playlist-import-export/</guid>
+      <description>&lt;p&gt;Spotify 是我最喜欢的音乐播放平台，也是国外非常流行的音乐平台，外文歌曲肯定比较全，国内华语歌曲也是比较多的。国内听周杰伦的歌曲需要使用 QQ 音乐，而使用 spotify 的话，一个平台，就可以搞定国内多个音乐平台。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

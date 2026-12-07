@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>DSub for Subsonic on 美阅</title>
+    <link>https://moonue.com/tags/dsub-for-subsonic/</link>
+    <description>Recent content in DSub for Subsonic on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 09 Oct 2022 01:55:16 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/dsub-for-subsonic/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>DSub for Subsonic 免费下载</title>
+      <link>https://moonue.com/posts/dsub-subsonic-android-music/</link>
+      <pubDate>Sun, 09 Oct 2022 01:55:16 +0800</pubDate>
+      <guid>https://moonue.com/posts/dsub-subsonic-android-music/</guid>
+      <description>&lt;p&gt;DSub for Subsonic 是一个第三方的支持远程播放器的软件，小编是搭载 Navidrome 自建的播放器使用的，使用起来非常不错，但是在下载 DSub 的时候，却发现需要450日元，于是在 github 上找到安装包，这里分享给大家，找遍百度也没有找到，所以且用且珍惜吧！&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

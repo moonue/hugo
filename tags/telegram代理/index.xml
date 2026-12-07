@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Telegram代理 on 美阅</title>
+    <link>https://moonue.com/tags/telegram%E4%BB%A3%E7%90%86/</link>
+    <description>Recent content in Telegram代理 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 22 Dec 2022 21:27:30 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/telegram%E4%BB%A3%E7%90%86/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>一键搭建 Telegram 的 MTProto 代理</title>
+      <link>https://moonue.com/posts/telegram-mtproto-proxy-setup/</link>
+      <pubDate>Thu, 22 Dec 2022 21:27:30 +0800</pubDate>
+      <guid>https://moonue.com/posts/telegram-mtproto-proxy-setup/</guid>
+      <description>&lt;h3 id=&#34;mtproto协议介绍&#34;&gt;MTProto协议介绍&lt;/h3&gt;
+&lt;p&gt;MTProto协议是 Telegram 为了对抗网络封锁开发的专用代理（MTProxy）协议，目前全平台的 TG 客户端中都支持MTProto协议和MTProxy代理。有了MTProxy代理，即使没有VPN或者其他代理的情况下，也能顺畅访问TG。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

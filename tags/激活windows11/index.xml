@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>激活windows11 on 美阅</title>
+    <link>https://moonue.com/tags/%E6%BF%80%E6%B4%BBwindows11/</link>
+    <description>Recent content in 激活windows11 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 10 Oct 2021 10:11:50 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/%E6%BF%80%E6%B4%BBwindows11/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>如何激活 windows 11 和windows 10</title>
+      <link>https://moonue.com/posts/downgrade-windows-11-to-windows-10/</link>
+      <pubDate>Sun, 10 Oct 2021 10:11:50 +0800</pubDate>
+      <guid>https://moonue.com/posts/downgrade-windows-11-to-windows-10/</guid>
+      <description>&lt;p&gt;推荐大家采用 KMS 激活windows 11&lt;/p&gt;
+&lt;h2 id=&#34;操作方法&#34;&gt;操作方法：&lt;/h2&gt;
+&lt;p&gt;右键 Windows 图标，选择 &lt;strong&gt;Windows 终端（管理员）&lt;/strong&gt; 选项，分别复制粘贴下面的代码，按下 &lt;strong&gt;Enter&lt;/strong&gt; 即可激活。&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;slmgr /ipk W269N-WFGWX-YVC9B-4J6C9-T83GX
+
+slmgr /skms kms.03k.org
+
+slmgr /ato
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;https://t.tenmeng.com:1800/i/2024/03/25/6601130e9f9ba.png&#34;&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

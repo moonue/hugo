@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Clash on 美阅</title>
+    <link>https://moonue.com/tags/clash/</link>
+    <description>Recent content in Clash on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Tue, 25 Oct 2022 07:29:17 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/tags/clash/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>clash订阅转换</title>
+      <link>https://moonue.com/posts/clash-subscription-converter/</link>
+      <pubDate>Tue, 25 Oct 2022 07:29:17 +0800</pubDate>
+      <guid>https://moonue.com/posts/clash-subscription-converter/</guid>
+      <description>&lt;p&gt;今天推荐大家几个 clash 订阅转换 ，其实这也是源于在使用 clash 的时候，发现clash 安卓版本非常的好用，所以想着使用 &lt;a href=&#34;https://www.aijige.com/s/5rYHY&#34;&gt;clash Android&lt;/a&gt; 。&lt;/p&gt;
+&lt;p&gt;来源网站：&lt;a href=&#34;https://acl4ssr.netlify.app/&#34;&gt;https://acl4ssr.netlify.app/&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&#34;转换链接&#34;&gt;转换链接&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&#34;https://acl4ssr-sub.github.io/&#34;&gt;订阅转换-GitHub版 (acl4ssr-sub)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://id9.cc/&#34;&gt;订阅转换-品云在线版(id9.cc)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://sub.xeton.dev/&#34;&gt;订阅转换-sub作者版(xeton.dev)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://sub.tsutsu.one/&#34;&gt;订阅转换-つつ版(tsutsu)&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Deepseek on 美阅</title>
+    <link>https://moonue.com/categories/deepseek/</link>
+    <description>Recent content in Deepseek on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 20 Feb 2025 07:37:34 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/categories/deepseek/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cherry Studio可以免费接入Deepseek的AI软件</title>
+      <link>https://moonue.com/posts/cherry-studio-deepseek-ai-client/</link>
+      <pubDate>Thu, 20 Feb 2025 07:37:34 +0800</pubDate>
+      <guid>https://moonue.com/posts/cherry-studio-deepseek-ai-client/</guid>
+      <description>&lt;p&gt;一次偶然的机会接触到Cherry Studio，当时是在视频网站看到用这个方式接入到Deepseek，当时觉得这个方式非常好，以前我都是用网页端接入，但是由于要访问网络，觉得还是本地接入更方便一些。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

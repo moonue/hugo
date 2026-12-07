@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>神器 on 美阅</title>
+    <link>https://moonue.com/categories/%E7%A5%9E%E5%99%A8/</link>
+    <description>Recent content in 神器 on 美阅</description>
+    <image>
+      <title>美阅</title>
+      <url>https://moonue.com/opengraph.webp</url>
+      <link>https://moonue.com/opengraph.webp</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 10 Nov 2024 07:17:20 +0800</lastBuildDate>
+    <atom:link href="https://moonue.com/categories/%E7%A5%9E%E5%99%A8/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>检测微信好友删除神器，李跳跳5.0内测版</title>
+      <link>https://moonue.com/posts/litiaotiao-wechat-friend-checker/</link>
+      <pubDate>Sun, 10 Nov 2024 07:17:20 +0800</pubDate>
+      <guid>https://moonue.com/posts/litiaotiao-wechat-friend-checker/</guid>
+      <description>&lt;p&gt;最近看到李跳跳更新了好友5.0内测版本，赶紧去测试了一下，效果还是很不错，这款软件虽然用的次数不多，但是还是可以检测到哪些好友被删除了还不知道。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
